@@ -342,6 +342,12 @@ const FEEDS = [
 
   // ── Video ─────────────────────────────────────────────────────────────────
     {
+    id: "yt-intunetraining",
+    label: "Intune.Training",
+    type: "video",
+    url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCfmMlhX5TW8cicxHw6ExYVA",
+  },
+    {
     id: "yt-macdevopsyvr",
     label: "MacDevOpsYRV",
     type: "video",
