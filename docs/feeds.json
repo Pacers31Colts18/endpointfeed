@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:29:53.714Z",
+  "generatedAt": "2026-12-10T19:16:43.317Z",
   "feeds": [
     {
       "id": "tiagocarvalho",
@@ -7,6 +7,39 @@
       "type": "rss",
       "url": "https://www.tiagoscarvalho.com/rss.xml",
       "items": [
+        {
+          "title": "Is It Your Intune Policy or a Microsoft Incident? A Browser-Only Triage Runbook",
+          "link": "https://www.tiagoscarvalho.com/microsoft-intune/intune-policy-or-microsoft-incident-triage",
+          "pubDate": "2026-12-10T14:21:12.000Z",
+          "summary": "Triage one Windows configuration profile in the browser. Compare Intune service health, targeting, device check-in and report evidence before escalating.",
+          "author": "",
+          "categories": [
+            "microsoft-intune"
+          ],
+          "type": "rss"
+        },
+        {
+          "title": "Who Still Uses SMS for MFA? A Read-Only Microsoft Entra Audit Before February 2027",
+          "link": "https://www.tiagoscarvalho.com/azure-entra-id/entra-sms-voice-mfa-audit",
+          "pubDate": "2026-12-10T10:50:58.000Z",
+          "summary": "Audit SMS and voice MFA dependency in Microsoft Entra using browser reports, sign-in details and policy checks. A read-only guide before the 2027 rollout.",
+          "author": "",
+          "categories": [
+            "azure-entra-id"
+          ],
+          "type": "rss"
+        },
+        {
+          "title": "Microsoft Teams Phishing: Audit Your Tenant Before a Fake Helpdesk Call",
+          "link": "https://www.tiagoscarvalho.com/microsoft-teams/teams-phishing-fake-helpdesk-security-audit",
+          "pubDate": "2026-12-10T09:30:46.000Z",
+          "summary": "Audit Teams external access, messaging protections and reporting in the browser. A read-only admin guide with real screenshots and a practical review worksheet.",
+          "author": "",
+          "categories": [
+            "microsoft-teams"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Who Can Access Your Mailbox? Audit Delegated Permissions in Exchange Online",
           "link": "https://www.tiagoscarvalho.com/exchange-online/exchange-online-mailbox-delegation-audit",
@@ -28,42 +61,9 @@
             "exchange-online"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Who Can Invite Guests to Your Microsoft 365 Tenant? A Step-by-Step Entra Security Audit",
-          "link": "https://www.tiagoscarvalho.com/azure-entra-id/entra-guest-invitations-security-audit",
-          "pubDate": "2026-12-07T13:29:07.000Z",
-          "summary": "Audit who can invite guests in Microsoft Entra. Check directory visibility, domain rules, cross-tenant exceptions and audit evidence, using only the browser.",
-          "author": "",
-          "categories": [
-            "azure-entra-id"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Microsoft Entra PIM Step by Step: Your First Zero Trust Pilot",
-          "link": "https://www.tiagoscarvalho.com/azure-entra-id/entra-pim-zero-trust-implementation",
-          "pubDate": "2026-12-07T07:40:15.000Z",
-          "summary": "Follow a simple Microsoft Entra PIM setup: check licences, configure approval, activate a test role and verify access. Includes an evidence checklist.",
-          "author": "",
-          "categories": [
-            "azure-entra-id"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Who Changed This Conditional Access Policy? Detect Configuration Drift in Microsoft Entra",
-          "link": "https://www.tiagoscarvalho.com/azure-entra-id/entra-conditional-access-configuration-drift",
-          "pubDate": "2026-12-04T14:31:29.000Z",
-          "summary": "Detect Conditional Access configuration drift with Entra Tenant Governance, trace the change in audit logs, and verify recovery in a browser-only lab.",
-          "author": "",
-          "categories": [
-            "azure-entra-id"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:26.035Z",
+      "fetchedAt": "2026-12-10T19:16:16.912Z",
       "error": null
     },
     {
@@ -138,7 +138,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:26.002Z",
+      "fetchedAt": "2026-12-10T19:16:16.886Z",
       "error": null
     },
     {
@@ -193,7 +193,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:26.388Z",
+      "fetchedAt": "2026-12-10T19:16:16.931Z",
       "error": null
     },
     {
@@ -278,7 +278,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:26.917Z",
+      "fetchedAt": "2026-12-10T19:16:17.454Z",
       "error": null
     },
     {
@@ -321,7 +321,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:27.632Z",
+      "fetchedAt": "2026-12-10T19:16:18.000Z",
       "error": null
     },
     {
@@ -407,7 +407,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:27.075Z",
+      "fetchedAt": "2026-12-10T19:16:17.526Z",
       "error": null
     },
     {
@@ -486,7 +486,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:27.638Z",
+      "fetchedAt": "2026-12-10T19:16:18.086Z",
       "error": null
     },
     {
@@ -496,6 +496,18 @@
       "type": "rss",
       "url": "https://www.manishbangia.com/feed/",
       "items": [
+        {
+          "title": "Deploy Windows Applications with Microsoft Intune",
+          "link": "https://www.manishbangia.com/deploy-windows-applications-with-microsoft-intune/",
+          "pubDate": "2026-12-10T10:06:08.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [
+            "Intune",
+            "Cloud"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Build a Windows 11 Intune Test Lab with Hyper-V",
           "link": "https://www.manishbangia.com/windows-11-hyper-v-pro/",
@@ -548,20 +560,9 @@
             "Intune"
           ],
           "type": "rss"
-        },
-        {
-          "title": "How to Deploy Feature Updates Using Microsoft Intune",
-          "link": "https://www.manishbangia.com/how-to-deploy-feature-updates-using-microsoft-intune/",
-          "pubDate": "2026-06-08T09:00:21.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "SCCM"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:31.260Z",
+      "fetchedAt": "2026-12-10T19:16:20.819Z",
       "error": null
     },
     {
@@ -643,7 +644,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:31.941Z",
+      "fetchedAt": "2026-12-10T19:16:20.996Z",
       "error": null
     },
     {
@@ -653,6 +654,20 @@
       "type": "rss",
       "url": "https://powershellisfun.com/feed/",
       "items": [
+        {
+          "title": "Using PowerShell scripts on macOS Devices in Intune instead of sh or zsh scripts",
+          "link": "https://powershellisfun.com/2026/12/10/using-powershell-scripts-on-macos-devices-in-intune-instead-of-sh-or-zsh-scripts/",
+          "pubDate": "2026-12-10T10:24:17.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [
+            "Intune",
+            "macOS",
+            "Microsoft Endpoint Manager",
+            "PowerShell"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Using the ConvertFrom-StringData Cmdlet in PowerShell",
           "link": "https://powershellisfun.com/2026/12/04/using-the-convertfrom-stringdata-cmdlet-in-powershell/",
@@ -696,20 +711,9 @@
             "PowerShell"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Search your PowerShell Command-Line History and execute one or more entries",
-          "link": "https://powershellisfun.com/2026/11/06/search-your-powershell-command-line-history-and-execute-one-or-more-entries/",
-          "pubDate": "2026-11-06T15:43:56.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "PowerShell"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:31.373Z",
+      "fetchedAt": "2026-12-10T19:16:20.877Z",
       "error": null
     },
     {
@@ -776,7 +780,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:31.808Z",
+      "fetchedAt": "2026-12-10T19:16:21.365Z",
       "error": null
     },
     {
@@ -786,6 +790,18 @@
       "type": "rss",
       "url": "https://scloud.work/en/rss.xml",
       "items": [
+        {
+          "title": "Device Control Block USB: How to Block USB Drives with Intune",
+          "link": "https://scloud.work/en/device-control-block-usb-how-to-block-usb-drives-with-intune/",
+          "pubDate": "2026-12-10T05:00:00.000Z",
+          "summary": "Block USB storage with an Intune Device Control policy: enable device control, build reusable settings and allow approved drives, step by step.",
+          "author": "",
+          "categories": [
+            "microsoft-intune",
+            "security"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Cloud PKI vs Certificate Connector: Which Path Should You Choose?",
           "link": "https://scloud.work/en/cloud-pki-vs-certificate-connector/",
@@ -832,21 +848,9 @@
             "windows-autopilot"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Remove Any Preinstalled Microsoft Store App with Intune Settings Catalog",
-          "link": "https://scloud.work/en/remove-microsoft-store-apps-intune-settings-catalog/",
-          "pubDate": "2026-08-24T07:00:00.000Z",
-          "summary": "Removing custom Microsoft Store apps in Intune used to mean OMA URI and a registry fix. Settings Catalog now does it natively.",
-          "author": "",
-          "categories": [
-            "microsoft-intune",
-            "microsoft-windows-11"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:31.564Z",
+      "fetchedAt": "2026-12-10T19:16:21.052Z",
       "error": null
     },
     {
@@ -925,7 +929,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:33.254Z",
+      "fetchedAt": "2026-12-10T19:16:22.202Z",
       "error": null
     },
     {
@@ -1009,7 +1013,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:32.097Z",
+      "fetchedAt": "2026-12-10T19:16:21.747Z",
       "error": null
     },
     {
@@ -1084,7 +1088,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:32.548Z",
+      "fetchedAt": "2026-12-10T19:16:21.777Z",
       "error": null
     },
     {
@@ -1166,7 +1170,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:32.234Z",
+      "fetchedAt": "2026-12-10T19:16:21.644Z",
       "error": null
     },
     {
@@ -1232,7 +1236,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:34.315Z",
+      "fetchedAt": "2026-12-10T19:16:23.336Z",
       "error": null
     },
     {
@@ -1302,7 +1306,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:33.508Z",
+      "fetchedAt": "2026-12-10T19:16:22.274Z",
       "error": null
     },
     {
@@ -1312,7 +1316,7 @@
       "type": "rss",
       "url": "https://skiptotheendpoint.co.uk/rss",
       "items": [],
-      "fetchedAt": "2026-12-10T02:29:33.449Z",
+      "fetchedAt": "2026-12-10T19:16:22.350Z",
       "error": "HTTP 403"
     },
     {
@@ -1367,7 +1371,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:33.773Z",
+      "fetchedAt": "2026-12-10T19:16:22.342Z",
       "error": null
     },
     {
@@ -1432,7 +1436,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:34.803Z",
+      "fetchedAt": "2026-12-10T19:16:23.673Z",
       "error": null
     },
     {
@@ -1517,7 +1521,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:34.459Z",
+      "fetchedAt": "2026-12-10T19:16:23.412Z",
       "error": null
     },
     {
@@ -1589,7 +1593,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:35.648Z",
+      "fetchedAt": "2026-12-10T19:16:23.962Z",
       "error": null
     },
     {
@@ -1667,7 +1671,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:36.349Z",
+      "fetchedAt": "2026-12-10T19:16:24.992Z",
       "error": null
     },
     {
@@ -1743,7 +1747,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:37.079Z",
+      "fetchedAt": "2026-12-10T19:16:25.487Z",
       "error": null
     },
     {
@@ -1821,7 +1825,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:36.713Z",
+      "fetchedAt": "2026-12-10T19:16:25.348Z",
       "error": null
     },
     {
@@ -1887,7 +1891,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:37.295Z",
+      "fetchedAt": "2026-12-10T19:16:25.477Z",
       "error": null
     },
     {
@@ -1942,7 +1946,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:36.931Z",
+      "fetchedAt": "2026-12-10T19:16:25.457Z",
       "error": null
     },
     {
@@ -2023,7 +2027,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:38.348Z",
+      "fetchedAt": "2026-12-10T19:16:25.741Z",
       "error": null
     },
     {
@@ -2109,7 +2113,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:37.446Z",
+      "fetchedAt": "2026-12-10T19:16:25.544Z",
       "error": null
     },
     {
@@ -2187,7 +2191,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:39.908Z",
+      "fetchedAt": "2026-12-10T19:16:27.239Z",
       "error": null
     },
     {
@@ -2272,7 +2276,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:37.511Z",
+      "fetchedAt": "2026-12-10T19:16:25.629Z",
       "error": null
     },
     {
@@ -2328,7 +2332,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:40.069Z",
+      "fetchedAt": "2026-12-10T19:16:27.410Z",
       "error": null
     },
     {
@@ -2414,7 +2418,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:41.130Z",
+      "fetchedAt": "2026-12-10T19:16:28.500Z",
       "error": null
     },
     {
@@ -2500,7 +2504,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:40.091Z",
+      "fetchedAt": "2026-12-10T19:16:27.323Z",
       "error": null
     },
     {
@@ -2509,6 +2513,21 @@
       "type": "rss",
       "url": "https://office365itpros.com/feed/",
       "items": [
+        {
+          "title": "Creating a Microsoft 365 Companion App with PowerShell",
+          "link": "https://office365itpros.com/2026/12/10/companion-app-powershell/?utm_source=rss&utm_medium=rss&utm_campaign=companion-app-powershell",
+          "pubDate": "2026-12-10T07:00:00.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [
+            "Microsoft 365",
+            "Microsoft Graph",
+            "PowerShell",
+            "GitHub Copilot",
+            "Microsoft 365 companion app"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Use SMTP AUTH and OAuth 2.0 to Send Email Via Exchange Online",
           "link": "https://office365itpros.com/2026/12/09/smtp-auth-oauth2/?utm_source=rss&utm_medium=rss&utm_campaign=smtp-auth-oauth2",
@@ -2567,24 +2586,9 @@
             "Microsoft Graph PowerShell SDK"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Understanding Why a Loop Container Grew So Large",
-          "link": "https://office365itpros.com/2026/12/03/loop-container-got-so-large/?utm_source=rss&utm_medium=rss&utm_campaign=loop-container-got-so-large",
-          "pubDate": "2026-12-03T07:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Microsoft Purview",
-            "SharePoint Online",
-            "Loop container",
-            "Loop workspace",
-            "Microsoft Purview Data lifecycle"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:40.153Z",
+      "fetchedAt": "2026-12-10T19:16:27.347Z",
       "error": null
     },
     {
@@ -2639,7 +2643,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:41.346Z",
+      "fetchedAt": "2026-12-10T19:16:28.679Z",
       "error": null
     },
     {
@@ -2704,7 +2708,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:41.319Z",
+      "fetchedAt": "2026-12-10T19:16:28.789Z",
       "error": null
     },
     {
@@ -2787,7 +2791,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:41.778Z",
+      "fetchedAt": "2026-12-10T19:16:29.490Z",
       "error": null
     },
     {
@@ -2843,7 +2847,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:41.638Z",
+      "fetchedAt": "2026-12-10T19:16:29.191Z",
       "error": null
     },
     {
@@ -2908,7 +2912,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:42.464Z",
+      "fetchedAt": "2026-12-10T19:16:29.946Z",
       "error": null
     },
     {
@@ -2989,7 +2993,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:43.512Z",
+      "fetchedAt": "2026-12-10T19:16:31.070Z",
       "error": null
     },
     {
@@ -3044,7 +3048,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:42.833Z",
+      "fetchedAt": "2026-12-10T19:16:30.240Z",
       "error": null
     },
     {
@@ -3053,7 +3057,7 @@
       "type": "rss",
       "url": "https://macadminmusings.com/feed.xml",
       "items": [],
-      "fetchedAt": "2026-12-10T02:29:42.220Z",
+      "fetchedAt": "2026-12-10T19:16:29.850Z",
       "error": "HTTP 403"
     },
     {
@@ -3134,7 +3138,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:43.628Z",
+      "fetchedAt": "2026-12-10T19:16:31.135Z",
       "error": null
     },
     {
@@ -3205,7 +3209,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:43.667Z",
+      "fetchedAt": "2026-12-10T19:16:31.236Z",
       "error": null
     },
     {
@@ -3290,7 +3294,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:43.854Z",
+      "fetchedAt": "2026-12-10T19:16:31.229Z",
       "error": null
     },
     {
@@ -3345,7 +3349,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:43.924Z",
+      "fetchedAt": "2026-12-10T19:16:32.654Z",
       "error": null
     },
     {
@@ -3428,7 +3432,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.422Z",
+      "fetchedAt": "2026-12-10T19:16:32.762Z",
       "error": null
     },
     {
@@ -3502,7 +3506,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.240Z",
+      "fetchedAt": "2026-12-10T19:16:33.079Z",
       "error": null
     },
     {
@@ -3567,7 +3571,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/HkTF-5co2Qs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.212Z",
+      "fetchedAt": "2026-12-10T19:16:32.792Z",
       "error": null
     },
     {
@@ -3632,7 +3636,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/7Ec5hg7-lMM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.360Z",
+      "fetchedAt": "2026-12-10T19:16:32.782Z",
       "error": null
     },
     {
@@ -3697,7 +3701,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/-CA-vLlicUc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.526Z",
+      "fetchedAt": "2026-12-10T19:16:33.166Z",
       "error": null
     },
     {
@@ -3762,7 +3766,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/OSqBUgnuHIY/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.563Z",
+      "fetchedAt": "2026-12-10T19:16:33.171Z",
       "error": null
     },
     {
@@ -3827,7 +3831,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/dxP5pPMVjVU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.572Z",
+      "fetchedAt": "2026-12-10T19:16:33.275Z",
       "error": null
     },
     {
@@ -3892,7 +3896,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/dJiGpZ0RyUQ/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.784Z",
+      "fetchedAt": "2026-12-10T19:16:33.354Z",
       "error": null
     },
     {
@@ -3957,7 +3961,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/yJZ5QqBhCw8/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.904Z",
+      "fetchedAt": "2026-12-10T19:16:33.467Z",
       "error": null
     },
     {
@@ -4023,7 +4027,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/ukzA54oxToc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.925Z",
+      "fetchedAt": "2026-12-10T19:16:33.365Z",
       "error": null
     },
     {
@@ -4032,6 +4036,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5CI6Etl3fmyhcmxovhowtw",
       "items": [
+        {
+          "title": "Thousands Compromised in Active IIS Attacks!",
+          "link": "https://www.youtube.com/shorts/hGmivQzEEA4",
+          "pubDate": "2026-12-10T15:56:54.000Z",
+          "summary": "The NemeIIS vulnerability is already being actively exploited, with thousands of systems reportedly compromised. If you're running affected Microsoft IIS infrastructure, patching should be an immediate priority. Particularly any instances which are public facing. Don't wait for your next scheduled m",
+          "author": "5bytespodcast",
+          "categories": [],
+          "type": "video",
+          "videoId": null,
+          "thumbnail": "https://i1.ytimg.com/vi/hGmivQzEEA4/hqdefault.jpg"
+        },
         {
           "title": "Post-Quantum Pressure, Intune Compliance False Flags & Another Huge Patch Tuesday!",
           "link": "https://www.youtube.com/watch?v=dxHykzFqi8k",
@@ -4075,20 +4090,9 @@
           "type": "video",
           "videoId": null,
           "thumbnail": "https://i4.ytimg.com/vi/ci7mVwXBJrQ/hqdefault.jpg"
-        },
-        {
-          "title": "Dealing with AI Fatigue",
-          "link": "https://www.youtube.com/shorts/vqZPL4WUlW4",
-          "pubDate": "2026-11-25T11:30:37.000Z",
-          "summary": "At the end of a very long video reviewing the announcements from Microsoft Ignite 2026, I give some thoughts on AI announcement fatigue.",
-          "author": "5bytespodcast",
-          "categories": [],
-          "type": "video",
-          "videoId": null,
-          "thumbnail": "https://i3.ytimg.com/vi/vqZPL4WUlW4/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.888Z",
+      "fetchedAt": "2026-12-10T19:16:33.429Z",
       "error": null
     },
     {
@@ -4153,7 +4157,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/qa6E9BA3pSk/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:44.926Z",
+      "fetchedAt": "2026-12-10T19:16:33.428Z",
       "error": null
     },
     {
@@ -4219,7 +4223,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/u9dXm9My_wM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.149Z",
+      "fetchedAt": "2026-12-10T19:16:33.548Z",
       "error": null
     },
     {
@@ -4285,7 +4289,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/zAXUKF_mYTg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.168Z",
+      "fetchedAt": "2026-12-10T19:16:33.633Z",
       "error": null
     },
     {
@@ -4351,7 +4355,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/yAUMxppqmSE/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.104Z",
+      "fetchedAt": "2026-12-10T19:16:33.580Z",
       "error": null
     },
     {
@@ -4416,7 +4420,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/UGK6nQ8KV3c/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.103Z",
+      "fetchedAt": "2026-12-10T19:16:33.554Z",
       "error": null
     },
     {
@@ -4482,7 +4486,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/fMkhh40cUk0/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.299Z",
+      "fetchedAt": "2026-12-10T19:16:33.767Z",
       "error": null
     },
     {
@@ -4494,7 +4498,7 @@
         {
           "title": "12/9/26 ViaMonstra Academy - Updates and Q&A for ConfigMgr / OSD / Intune",
           "link": "https://www.youtube.com/watch?v=JqAFN88wxVE",
-          "pubDate": "2026-12-09T22:31:13.000Z",
+          "pubDate": "2026-12-10T11:04:36.000Z",
           "summary": "Join us every week for Updates, Q&A, and roundtable discussions on anything related to Windows deployment, MDT, ConfigMgr, or Intune. https://academy.viamonstra.com/courses/office-hours-community-edition #sccm #msintune #configmgr #mdt",
           "author": "ViaMonstra Online Academy",
           "categories": [],
@@ -4547,7 +4551,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/i8pc61XHnJU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.301Z",
+      "fetchedAt": "2026-12-10T19:16:33.801Z",
       "error": null
     },
     {
@@ -4612,7 +4616,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/oOnpB_Kttk8/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.292Z",
+      "fetchedAt": "2026-12-10T19:16:33.717Z",
       "error": null
     },
     {
@@ -4677,7 +4681,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/e1yehdbIJqI/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.269Z",
+      "fetchedAt": "2026-12-10T19:16:33.728Z",
       "error": null
     },
     {
@@ -4742,7 +4746,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/nTpjzkWYWBA/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.562Z",
+      "fetchedAt": "2026-12-10T19:16:33.888Z",
       "error": null
     },
     {
@@ -4807,7 +4811,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/TDUWFZExM1k/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.487Z",
+      "fetchedAt": "2026-12-10T19:16:33.955Z",
       "error": null
     },
     {
@@ -4872,7 +4876,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/SXp8t-PyPhs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.530Z",
+      "fetchedAt": "2026-12-10T19:16:33.888Z",
       "error": null
     },
     {
@@ -4881,6 +4885,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2L2yLOfoP_7A6fw4QTjvtA",
       "items": [
+        {
+          "title": "Prompting Isn't Enough: Build AI Agents",
+          "link": "https://www.youtube.com/shorts/_jY8R55LyBY",
+          "pubDate": "2026-12-10T13:00:20.000Z",
+          "summary": "Building AI agents is the next step beyond prompt engineering. Develop AI skills within your existing profession, whether that's marketing, finance or technology. Nelson Cicchitto, CEO of Avatier, shares his perspective on AI careers and the future of work in Episode 106 of The Cloud Architects Netw",
+          "author": "The Cloud Architects Network",
+          "categories": [],
+          "type": "video",
+          "videoId": null,
+          "thumbnail": "https://i4.ytimg.com/vi/_jY8R55LyBY/hqdefault.jpg"
+        },
         {
           "title": "Episode 106: \"Super Intelligence\"",
           "link": "https://www.youtube.com/watch?v=E-fJUzmpyjY",
@@ -4924,20 +4939,9 @@
           "type": "video",
           "videoId": "dQuaiEOAZTs",
           "thumbnail": "https://i1.ytimg.com/vi/dQuaiEOAZTs/hqdefault.jpg"
-        },
-        {
-          "title": "Episode 105: Leak and You Shall Find",
-          "link": "https://www.youtube.com/watch?v=tsK8oJVDbd8",
-          "pubDate": "2026-09-28T23:17:05.000Z",
-          "summary": "You turned on MFA, you finished your security awareness training, and you think you're covered. You're probably not... Five years after his first visit, Donovan Stevens from SpyCloud is back to show us how much of our digital lives is already sitting in the criminal underground, and how little it ta",
-          "author": "The Cloud Architects Network",
-          "categories": [],
-          "type": "video",
-          "videoId": "tsK8oJVDbd8",
-          "thumbnail": "https://i1.ytimg.com/vi/tsK8oJVDbd8/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.509Z",
+      "fetchedAt": "2026-12-10T19:16:33.869Z",
       "error": null
     },
     {
@@ -4947,7 +4951,7 @@
       "badge": "Nerdio",
       "url": "https://getnerdio.com/resources/feed/",
       "items": [],
-      "fetchedAt": "2026-12-10T02:29:45.710Z",
+      "fetchedAt": "2026-12-10T19:16:34.048Z",
       "error": "HTTP 403"
     },
     {
@@ -4957,7 +4961,7 @@
       "badge": "Recast Software",
       "url": "https://www.recastsoftware.com/blog/feed/",
       "items": [],
-      "fetchedAt": "2026-12-10T02:29:45.734Z",
+      "fetchedAt": "2026-12-10T19:16:34.124Z",
       "error": null
     },
     {
@@ -5023,7 +5027,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:46.989Z",
+      "fetchedAt": "2026-12-10T19:16:35.106Z",
       "error": null
     },
     {
@@ -5079,7 +5083,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:45.674Z",
+      "fetchedAt": "2026-12-10T19:16:34.072Z",
       "error": null
     },
     {
@@ -5093,7 +5097,7 @@
           "title": "Release notes for Semi-Annual Enterprise Channel releases - Office release notes",
           "link": "https://learn.microsoft.com/en-us/officeupdates/semi-annual-enterprise-channel",
           "pubDate": "2026-12-09T00:45:00.000Z",
-          "summary": "...luded in Semi-Annual Enterprise Channel updates for Microsoft 365 Apps for enterprise, Microsoft 365 Apps for business, and the subscription versions of the desktop apps for Project and VisioImportant Beginning with the Version 2606 update release in July 2026, Microsoft will unify Semi-Annual En",
+          "summary": "...s article These release notes provide information about new features and nonsecurity updates that are included in Semi-Annual Enterprise Channel updates for Microsoft 365 Apps for enterprise,Important Beginning with the Version 2606 update release in July 2026, Microsoft will unify Semi-Annual En",
           "author": "",
           "categories": [],
           "type": "official"
@@ -5108,7 +5112,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:47.643Z",
+      "fetchedAt": "2026-12-10T19:16:35.595Z",
       "error": null
     },
     {
@@ -5164,7 +5168,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:47.002Z",
+      "fetchedAt": "2026-12-10T19:16:35.121Z",
       "error": null
     },
     {
@@ -5174,7 +5178,7 @@
       "badge": "Microsoft",
       "url": "https://learn.microsoft.com/api/search/rss?search=%22%2Fintune%2Fintune-service%2Ffundamentals%2Fin-development%22&locale=en-us&%24filter=%28category+eq+%27Documentation%27%29",
       "items": [],
-      "fetchedAt": "2026-12-10T02:29:47.221Z",
+      "fetchedAt": "2026-12-10T19:16:35.320Z",
       "error": null
     },
     {
@@ -5230,7 +5234,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:47.036Z",
+      "fetchedAt": "2026-12-10T19:16:35.136Z",
       "error": null
     },
     {
@@ -5244,7 +5248,7 @@
           "title": "What's new in Microsoft Intune - Microsoft Intune",
           "link": "https://learn.microsoft.com/en-us/intune/whats-new/",
           "pubDate": "2026-12-08T23:35:00.000Z",
-          "summary": "You can also read: Important notices Past releases in the What's new archive Information about how Intune service updates are released Note Each monthly service update is rolled out gradually to help ensure quality and reliability. ...s for Windows in the settings catalog Microsoft Intune nowApplies",
+          "summary": "You can also read: Important notices Past releases in the What's new archive Information about how Intune service updates are released Note Each monthly service update is rolled out gradually to help ensure quality and reliability. Device configuration New and updated settings for Windows ... Applie",
           "author": "",
           "categories": [],
           "type": "official"
@@ -5259,7 +5263,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:47.879Z",
+      "fetchedAt": "2026-12-10T19:16:35.623Z",
       "error": null
     },
     {
@@ -5269,6 +5273,15 @@
       "badge": "JAMF Software",
       "url": "https://www.jamf.com/blog/rss/",
       "items": [
+        {
+          "title": "Mac onboarding: where the digital employee experience begins",
+          "link": "https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/",
+          "pubDate": null,
+          "summary": "Onboarding is where the digital employee experience begins. Ready devices, apps and access give new hires a faster, smoother start. ]]>",
+          "author": "",
+          "categories": [],
+          "type": "official"
+        },
         {
           "title": "AI Governance visibility update: drilling down into devices and users for a more informed AI policy",
           "link": "https://www.jamf.com/blog/ai-governance-visibility-devices-users/",
@@ -5304,18 +5317,9 @@
           "author": "",
           "categories": [],
           "type": "official"
-        },
-        {
-          "title": "SoundCloud: From Manual Mac Setup to Zero-Touch Deployment with Jamf",
-          "link": "https://www.jamf.com/blog/soundcloud-mac-onboarding-jamf/",
-          "pubDate": null,
-          "summary": "SoundCloud uses Jamf to automate Apple device onboarding, from zero-touch setup to automated security policies, for hundreds of employees. ]]>",
-          "author": "",
-          "categories": [],
-          "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:52.141Z",
+      "fetchedAt": "2026-12-10T19:16:39.891Z",
       "error": null
     },
     {
@@ -5371,7 +5375,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:48.579Z",
+      "fetchedAt": "2026-12-10T19:16:36.191Z",
       "error": null
     },
     {
@@ -5426,7 +5430,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:47.938Z",
+      "fetchedAt": "2026-12-10T19:16:35.705Z",
       "error": null
     },
     {
@@ -5481,7 +5485,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:52.440Z",
+      "fetchedAt": "2026-12-10T19:16:40.131Z",
       "error": null
     },
     {
@@ -5536,7 +5540,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:52.358Z",
+      "fetchedAt": "2026-12-10T19:16:39.966Z",
       "error": null
     },
     {
@@ -5545,6 +5549,17 @@
       "type": "audio",
       "url": "https://podcast.macadmins.org/feed/",
       "items": [
+        {
+          "title": "Episode 488: Superman 6.0 with Kevin M. White",
+          "link": "https://podcast.macadmins.org/2026/12/10/episode-488-superman-6-0-with-kevin-m-white/",
+          "pubDate": "2026-12-10T10:58:12.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [
+            "Episodes"
+          ],
+          "type": "audio"
+        },
         {
           "title": "Episode 487: David Acland and a new compliance product",
           "link": "https://podcast.macadmins.org/2026/12/02/episode-487-david-acland-and-a-new-compliance-product/",
@@ -5588,20 +5603,9 @@
             "Episodes"
           ],
           "type": "audio"
-        },
-        {
-          "title": "Episode 483: Workbrew 2.0",
-          "link": "https://podcast.macadmins.org/2026/10/28/episode-483-workbrew-2-0/",
-          "pubDate": "2026-10-28T21:04:40.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:53.714Z",
+      "fetchedAt": "2026-12-10T19:16:43.317Z",
       "error": null
     },
     {
@@ -5656,7 +5660,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-10T02:29:52.528Z",
+      "fetchedAt": "2026-12-10T19:16:40.148Z",
       "error": null
     }
   ]
