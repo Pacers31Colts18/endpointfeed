@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:07:32.983Z",
+  "generatedAt": "2026-12-16T20:50:32.975Z",
   "feeds": [
     {
       "id": "tiagocarvalho",
@@ -7,6 +7,17 @@
       "type": "rss",
       "url": "https://www.tiagoscarvalho.com/rss.xml",
       "items": [
+        {
+          "title": "Two Windows Device Records with the Same Name in Entra: Which Record Matches Intune?",
+          "link": "https://www.tiagoscarvalho.com/microsoft-intune/intune-entra-duplicate-windows-device-name",
+          "pubDate": "2026-12-16T09:10:42.000Z",
+          "summary": "Match one Intune enrolment to the right Microsoft Entra device by ID. Learn what to check when two Windows records share a name and what the match proves.",
+          "author": "",
+          "categories": [
+            "microsoft-intune"
+          ],
+          "type": "rss"
+        },
         {
           "title": "A Device Hasn’t Checked In. Is It Really Gone?",
           "link": "https://www.tiagoscarvalho.com/microsoft-intune/intune-last-check-in-inactive-device-cleanup",
@@ -50,20 +61,9 @@
             "azure-entra-id"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Is It Your Intune Policy or a Microsoft Incident? A Browser-Only Triage Runbook",
-          "link": "https://www.tiagoscarvalho.com/microsoft-intune/intune-policy-or-microsoft-incident-triage",
-          "pubDate": "2026-12-10T14:21:12.000Z",
-          "summary": "Triage one Windows configuration profile in the browser. Compare Intune service health, targeting, device check-in and report evidence before escalating.",
-          "author": "",
-          "categories": [
-            "microsoft-intune"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:08.909Z",
+      "fetchedAt": "2026-12-16T20:49:48.762Z",
       "error": null
     },
     {
@@ -138,7 +138,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:08.913Z",
+      "fetchedAt": "2026-12-16T20:49:48.738Z",
       "error": null
     },
     {
@@ -193,7 +193,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:09.306Z",
+      "fetchedAt": "2026-12-16T20:49:49.456Z",
       "error": null
     },
     {
@@ -201,128 +201,18 @@
       "label": "modernworkspacehub.com - Alex Durrant",
       "type": "rss",
       "url": "https://modernworkspacehub.com/feed/",
-      "items": [
-        {
-          "title": "Rotate Intune Wallpaper and Lock Screen Images with the Seasons using Azure Automation",
-          "link": "https://modernworkspacehub.com/intune-wallpaper-azure-automation/?utm_source=rss&utm_medium=rss&utm_campaign=intune-wallpaper-azure-automation",
-          "pubDate": "2026-11-03T09:20:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Intune",
-            "Azure Automation",
-            "Graph API",
-            "Personalisation"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Azure VM OS disk and C: drive sizes don’t match? Fix in bulk, prevent in Bicep (no RDP required)",
-          "link": "https://modernworkspacehub.com/expand-azure-vm-os-disk/?utm_source=rss&utm_medium=rss&utm_campaign=expand-azure-vm-os-disk",
-          "pubDate": "2026-09-09T14:02:43.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Azure Virtual Desktop",
-            "AVD",
-            "Azure Image Builder",
-            "Bicep"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Mute Apps During Teams Calls Automatically: Teams Audio Ducking",
-          "link": "https://modernworkspacehub.com/mute-apps-during-teams-calls/?utm_source=rss&utm_medium=rss&utm_campaign=mute-apps-during-teams-calls",
-          "pubDate": "2026-08-26T14:18:08.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "M365",
-            "Windows",
-            "Audio",
-            "EUC",
-            "Free Tools"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Azure VM Script Runner: a free tool to run scripts, commands and PSADT deployments on Azure Windows VMs",
-          "link": "https://modernworkspacehub.com/azure-vm-script-runner/?utm_source=rss&utm_medium=rss&utm_campaign=azure-vm-script-runner",
-          "pubDate": "2026-08-11T15:02:23.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Azure Virtual Desktop",
-            "Automation",
-            "AVD",
-            "Azure Run Command"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Intune: setting regional settings using proactive remediations",
-          "link": "https://modernworkspacehub.com/intune-regional-settings-proactive-remediation/?utm_source=rss&utm_medium=rss&utm_campaign=intune-regional-settings-proactive-remediation",
-          "pubDate": "2026-07-16T14:18:36.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Intune",
-            "Endpoint Management",
-            "PowerShell",
-            "Proactive Remediations",
-            "Regional Settings"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:09.468Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:49:49.329Z",
+      "error": "HTTP 415"
     },
     {
       "id": "AndreiShchetkin",
       "label": "shchetkin.dev - Andrei Shchetkin",
       "type": "rss",
       "url": "https://shchetkin.dev/rss/",
-      "items": [
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/reverse-engineering-the-intune-portal-the-ai-enabled-cloud-pc-report/",
-          "pubDate": "2026-08-02T12:06:31.000Z",
-          "summary": "In this article we will get a Windows 365 report from Microsoft Graph that is not in the Graph documentation the AI-enabled Cloud PC report.The portal shows that report every time you open it, so an API for it must exist. It is just not documented anywhere. The]]>",
-          "author": "",
-          "categories": [
-            "Graph API"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/windows-365-migration-graph-api/",
-          "pubDate": "2026-06-06T14:08:37.000Z",
-          "summary": "In this article we're going to figure out how to migrate almost any Azure-based VM into a Windows 365 Cloud PC using the Microsoft Graph beta migration API.PrerequisitesI assume you're familiar with Microsoft Graph API, Entra ID, Cloud PC, and Provisioning Policies.What]]>",
-          "author": "",
-          "categories": [
-            "w365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/the-complete-windows-365-graph-api-developer-guide/",
-          "pubDate": "2025-12-23T15:09:22.000Z",
-          "summary": "Managing Windows 365 Cloud PCs at scale demands more than clicking through the Intune portal. If you're automating provisioning policies, building CI/CD pipelines for Cloud PC deployments, or integrating Windows 365 into your infrastructure-as-code workflows, the Microsoft Graph API is your only pat",
-          "author": "",
-          "categories": [
-            "w365"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:10.105Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:49:57.542Z",
+      "error": "Timeout after 8000ms"
     },
     {
       "id": "emsroute",
@@ -407,7 +297,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:09.530Z",
+      "fetchedAt": "2026-12-16T20:49:49.575Z",
       "error": null
     },
     {
@@ -415,77 +305,9 @@
       "label": "petervanderwoude.nl",
       "type": "rss",
       "url": "https://petervanderwoude.nl/feed/",
-      "items": [
-        {
-          "title": "Auditing Windows devices using the STIG and CIS audit baselines",
-          "link": "https://petervanderwoude.nl/post/auditing-windows-devices-using-the-stig-and-cis-audit-baselines/",
-          "pubDate": "2026-12-14T18:45:00.000Z",
-          "summary": "Read more]]>",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Keeping downloaded work files in OneDrive for Business on personal Windows devices",
-          "link": "https://petervanderwoude.nl/post/keeping-downloaded-work-files-in-onedrive-for-business-on-personal-windows-devices/",
-          "pubDate": "2026-12-07T18:45:00.000Z",
-          "summary": "Read more]]>",
-          "author": "",
-          "categories": [
-            "MAM",
-            "MAM for Windows",
-            "Microsoft Edge",
-            "Microsoft Intune",
-            "Windows 11"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Managing the approval of Windows updates using quality update policies",
-          "link": "https://petervanderwoude.nl/post/managing-the-approval-of-windows-updates-using-quality-update-policies/",
-          "pubDate": "2026-11-30T18:45:00.000Z",
-          "summary": "Read more]]>",
-          "author": "",
-          "categories": [
-            "Microsoft Intune",
-            "Windows 11",
-            "Windows Autopatch",
-            "Windows Update for Business",
-            "Windows Update for Business deployment service"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Getting started with maintenance windows for Windows updates",
-          "link": "https://petervanderwoude.nl/post/getting-started-with-maintenance-windows-for-windows-updates/",
-          "pubDate": "2026-11-23T18:45:00.000Z",
-          "summary": "Read more]]>",
-          "author": "",
-          "categories": [
-            "Maintenance windows",
-            "Microsoft Intune",
-            "Windows 11"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Changing network settings as standard user using Endpoint Privilege Management",
-          "link": "https://petervanderwoude.nl/post/changing-network-settings-as-standard-user-using-endpoint-privilege-management/",
-          "pubDate": "2026-11-16T18:45:00.000Z",
-          "summary": "Read more]]>",
-          "author": "",
-          "categories": [
-            "Endpoint Privilege Management",
-            "Microsoft Intune",
-            "Windows 11"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:10.150Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:49:57.485Z",
+      "error": "Timeout after 8000ms"
     },
     {
       "id": "manishbangia",
@@ -493,75 +315,9 @@
       "badge": "MVP",
       "type": "rss",
       "url": "https://www.manishbangia.com/feed/",
-      "items": [
-        {
-          "title": "Deploy Windows Applications with Microsoft Intune",
-          "link": "https://www.manishbangia.com/deploy-windows-applications-with-microsoft-intune/",
-          "pubDate": "2026-12-10T10:06:08.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Intune",
-            "Cloud"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Build a Windows 11 Intune Test Lab with Hyper-V",
-          "link": "https://www.manishbangia.com/windows-11-hyper-v-pro/",
-          "pubDate": "2026-11-25T10:11:21.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Cloud",
-            "Intune",
-            "Microsoft Entra",
-            "Windows",
-            "Windows 11"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Understanding Device Actions in Microsoft Intune: What They Do and When to Use Them",
-          "link": "https://www.manishbangia.com/understanding-device-actions-in-microsoft-intune-what-they-do-and-when-to-use-them/",
-          "pubDate": "2026-11-08T23:34:05.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Cloud",
-            "Intune"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "How to Enrol a Windows Device into Microsoft Intune",
-          "link": "https://www.manishbangia.com/how-to-enrol-windows-device-intune/",
-          "pubDate": "2026-10-24T05:06:12.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Cloud",
-            "Intune",
-            "Microsoft Entra"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "The Junior IT Guide: Making Sense of Entra ID, Intune, and Azure Portals",
-          "link": "https://www.manishbangia.com/junior-it-guide-entra-id-intune-and-azure-portals/",
-          "pubDate": "2026-10-14T01:32:30.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Cloud",
-            "Intune"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:12.686Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:49:50.485Z",
+      "error": "HTTP 415"
     },
     {
       "id": "evil365",
@@ -642,7 +398,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:12.824Z",
+      "fetchedAt": "2026-12-16T20:49:57.922Z",
       "error": null
     },
     {
@@ -711,7 +467,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:12.735Z",
+      "fetchedAt": "2026-12-16T20:49:57.848Z",
       "error": null
     },
     {
@@ -778,7 +534,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:13.236Z",
+      "fetchedAt": "2026-12-16T20:49:58.178Z",
       "error": null
     },
     {
@@ -848,7 +604,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:12.863Z",
+      "fetchedAt": "2026-12-16T20:49:57.715Z",
       "error": null
     },
     {
@@ -857,78 +613,9 @@
       "badge": "MVP",
       "type": "rss",
       "url": "https://dominiekverham.com/feed/",
-      "items": [
-        {
-          "title": "Consistent Management Across Customers with Nerdio Manager for MSP",
-          "link": "https://dominiekverham.com/consistent-management-across-customers-with-nerdio-manager-for-msp/",
-          "pubDate": "2026-11-20T09:45:07.000Z",
-          "summary": "What’s up, everyone! Welcome back to the Nerdio Manager for MSP mini-series! Each customer of an MSP is unique, but many of their configurations don’t have to be. Policies and settings that are common across customers can be defined as a baseline and applied to individual customer tenants. Keeping t",
-          "author": "",
-          "categories": [
-            "Azure Virtual Desktop",
-            "Intune",
-            "Nerdio",
-            "Windows 365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Nerdio Manager for MSP: Adding accounts",
-          "link": "https://dominiekverham.com/nerdio-manager-for-msp-adding-accounts/",
-          "pubDate": "2026-11-03T15:15:09.000Z",
-          "summary": "What’s up, everyone! Welcome back to the Nerdio Manager for MSP mini-series! Now that you’ve successfully deployed Nerdio Manager for MSP in your own environment, you have a powerful single-pane-of-glass to manage Microsoft solutions such as Azure Virtual Desktop, Windows 365, Microsoft Intune and m",
-          "author": "",
-          "categories": [
-            "Azure Virtual Desktop",
-            "Intune",
-            "Nerdio",
-            "Windows 365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Configuring Nerdio Manager for MSP: post-installation checklist",
-          "link": "https://dominiekverham.com/configuring-nerdio-manager-for-msp-post-installation-checklist/",
-          "pubDate": "2026-10-09T12:12:52.000Z",
-          "summary": "What’s up, everyone! Welcome back to the Nerdio Manager for MSP mini-series! By now you know which editions Nerdio offers and the advantage each edition brings to the table. If you followed along, you probably have a community edition up-and-running and are ready to kick the tires! Before we continu",
-          "author": "",
-          "categories": [
-            "Nerdio"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Installing Nerdio Manager for MSP",
-          "link": "https://dominiekverham.com/installing-nerdio-manager-for-msp/",
-          "pubDate": "2026-08-10T14:21:14.000Z",
-          "summary": "What’s up, everyone! Welcome back to the Nerdio Manager for MSP mini-series! In my previous post I showed the differences between Nerdio Manager for MSP and Nerdio Manager for Enterprise and when it’s the right fit for your use case. Let’s continue that journey and look at the individual components ",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Azure Virtual Desktop",
-            "Intune",
-            "Nerdio",
-            "Windows 365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Nerdio Manager showdown: Enterprise vs MSP",
-          "link": "https://dominiekverham.com/nerdio-manager-showdown-enterprise-vs-msp/",
-          "pubDate": "2026-07-23T11:40:32.000Z",
-          "summary": "What’s up, everyone! If you are managing virtual and physical desktops in the Microsoft ecosystem, chances are that you’ve heard about Nerdio and Nerdio Manager. Over the past few years, Nerdio has established itself as one of the leading management platforms for modern work, simplifying and optimiz",
-          "author": "",
-          "categories": [
-            "Azure",
-            "Azure Virtual Desktop",
-            "Nerdio",
-            "Windows 365"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:14.038Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:50:06.366Z",
+      "error": "Timeout after 8000ms"
     },
     {
       "id": "DieterKempeneers",
@@ -1010,7 +697,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:13.522Z",
+      "fetchedAt": "2026-12-16T20:49:58.570Z",
       "error": null
     },
     {
@@ -1084,7 +771,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:13.530Z",
+      "fetchedAt": "2026-12-16T20:49:58.518Z",
       "error": null
     },
     {
@@ -1166,7 +853,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:13.476Z",
+      "fetchedAt": "2026-12-16T20:49:58.434Z",
       "error": null
     },
     {
@@ -1232,7 +919,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:14.846Z",
+      "fetchedAt": "2026-12-16T20:50:07.784Z",
       "error": null
     },
     {
@@ -1302,7 +989,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:14.132Z",
+      "fetchedAt": "2026-12-16T20:50:06.760Z",
       "error": null
     },
     {
@@ -1312,7 +999,7 @@
       "type": "rss",
       "url": "https://skiptotheendpoint.co.uk/rss",
       "items": [],
-      "fetchedAt": "2026-12-16T09:07:14.246Z",
+      "fetchedAt": "2026-12-16T20:50:06.511Z",
       "error": "HTTP 403"
     },
     {
@@ -1367,7 +1054,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:14.182Z",
+      "fetchedAt": "2026-12-16T20:50:06.609Z",
       "error": null
     },
     {
@@ -1432,7 +1119,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:15.025Z",
+      "fetchedAt": "2026-12-16T20:50:08.156Z",
       "error": null
     },
     {
@@ -1517,7 +1204,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:14.922Z",
+      "fetchedAt": "2026-12-16T20:50:07.872Z",
       "error": null
     },
     {
@@ -1589,7 +1276,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:15.475Z",
+      "fetchedAt": "2026-12-16T20:50:08.997Z",
       "error": null
     },
     {
@@ -1667,7 +1354,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:16.564Z",
+      "fetchedAt": "2026-12-16T20:50:09.932Z",
       "error": null
     },
     {
@@ -1676,6 +1363,18 @@
       "type": "rss",
       "url": "https://www.niallbrady.com/feed/",
       "items": [
+        {
+          "title": "NemesIIS verification tool for SCCM/IIS updated to check for the NemesIIS worm",
+          "link": "https://www.niallbrady.com/2026/12/16/nemesiis-verification-tool-for-sccm-iis-updated-to-check-for-the-nemesiis-worm/",
+          "pubDate": "2026-12-16T18:53:27.000Z",
+          "summary": "Continue reading →]]>",
+          "author": "",
+          "categories": [
+            "NemesIIS",
+            "System Center Configuration Manager (Current Branch)"
+          ],
+          "type": "rss"
+        },
         {
           "title": "NemesIIS verification tool for SCCM/IIS",
           "link": "https://www.niallbrady.com/2026/12/13/nemesiis-verification-tool-for-sccm-iis/",
@@ -1694,9 +1393,11 @@
           "summary": "Continue reading →]]>",
           "author": "",
           "categories": [
+            "CMG",
+            "cmg",
+            "NemesIIS",
             "SCCM",
-            "System Center Configuration Manager (Current Branch)",
-            "Windows Server 2022"
+            "System Center Configuration Manager (Current Branch)"
           ],
           "type": "rss"
         },
@@ -1726,23 +1427,9 @@
             "ZorinOS"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Unable to optimize Teams in Windows 365 on macOS",
-          "link": "https://www.niallbrady.com/2026/10/31/unable-to-optimize-teams-in-windows-365-on-macos/",
-          "pubDate": "2026-10-31T00:35:00.000Z",
-          "summary": "Continue reading →]]>",
-          "author": "",
-          "categories": [
-            "macOS",
-            "Teams optimization",
-            "Windows 365",
-            "Windows 365 app"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:16.997Z",
+      "fetchedAt": "2026-12-16T20:50:10.629Z",
       "error": null
     },
     {
@@ -1820,7 +1507,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:17.254Z",
+      "fetchedAt": "2026-12-16T20:50:10.418Z",
       "error": null
     },
     {
@@ -1829,65 +1516,9 @@
       "badge": "MVP",
       "type": "rss",
       "url": "https://www.deploymentresearch.com/feed",
-      "items": [
-        {
-          "title": "DocumentDeployR: DeployR Documentation Made Easy",
-          "link": "https://www.deploymentresearch.com/documentdeployr-deployr-documentation-made-easy/",
-          "pubDate": "2026-12-10T22:49:36.000Z",
-          "summary": "If you work with ConfigMgr, you probably know the DocumentCMCB script: run it, and you get a report of your entire site. I wanted the same for DeployR, so I wrote DocumentDeployR. It is a free PowerShell script (MIT license) that you run on your DeployR server. It documents DeployR and the rest of t",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "CMPivot Query for CVE-2026-105519 Patch Status",
-          "link": "https://www.deploymentresearch.com/cmpivot-query-for-cve-2026-105519-patch-status/",
-          "pubDate": "2026-12-10T22:44:08.000Z",
-          "summary": "As we continue the week of patches I've been looking for any tools I can to help make our lives the slightest bit easier. Below you will find a CMPivot query for any servers that have IIS installed and the status of if they're patched to the appropriate build for their OS. The query looks […] The po",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Links from our sessions at MMS Midway 2026",
-          "link": "https://www.deploymentresearch.com/links-from-our-sessions-at-mms-midway-2026/",
-          "pubDate": "2026-11-06T23:15:56.000Z",
-          "summary": "As mentioned during our sessions at MMS Midway, links shared can be found below. Thank you to all that joined us, and we hope to see you at a future event! You can find upcoming MMS conferences here: https://mmsmoa.com/ Windows Autopilot Back to Basics Forward to Excellence, Monday, October 26, 10 a",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Adding Drivers During Windows 11 Inplace Upgrades with ConfigMgr Task Sequences",
-          "link": "https://www.deploymentresearch.com/adding-drivers-during-windows-11-inplace-upgrades-with-configmgr-task-sequences/",
-          "pubDate": "2026-10-30T14:35:08.000Z",
-          "summary": "When upgrading/servicing either Windows 10 or older Windows 11 versions to newer versions, your various modules is going to fall into one of four driver scenarios: Do nothing. Means that whatever driver that is there will happily work with the new Windows version. VMs often fall into this category, ",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Using Avalonia UI in DeployR Task Sequences",
-          "link": "https://www.deploymentresearch.com/using-avalonia-ui-in-deployr-task-sequences/",
-          "pubDate": "2026-09-01T07:59:38.000Z",
-          "summary": "Lately, I’ve been doing some testing with Avalonia UI and PowerShell in DeployR, and one of the things I wanted to try was a simple dialog for entering a computer name during a task sequence. The result is a PowerShell script that dynamically creates an Avalonia form and returns the computer name en",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:17.001Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:50:10.111Z",
+      "error": "HTTP 202"
     },
     {
       "id": "mattzaske",
@@ -1941,7 +1572,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:17.037Z",
+      "fetchedAt": "2026-12-16T20:50:10.291Z",
       "error": null
     },
     {
@@ -1950,6 +1581,18 @@
       "type": "rss",
       "url": "https://msendpointmgr.com/feed/",
       "items": [
+        {
+          "title": "Deep Dive: Testing Intune apps with VM snapshots and PowerShell",
+          "link": "https://msendpointmgr.com/2026/12/16/testing-intune-apps-hyper-v-powershell/",
+          "pubDate": "2026-12-16T15:02:34.000Z",
+          "summary": "How do you know what an installer did to your device? If you’ve read my blogs before, you’ll know I spend a lot of time with Win32 apps. This post covers a part of app packaging I don’t see talked about much… testing. Before I assign an app to a few thousand devices, have I […] The post Deep Dive: T",
+          "author": "",
+          "categories": [
+            "Win32 Apps",
+            "Troubleshooting"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Deep Dive: How Intune GRS retries required and failed apps",
           "link": "https://msendpointmgr.com/2026/11/22/deep-dive-how-intune-grs-retries-required-and-failed-apps/",
@@ -2007,22 +1650,9 @@
             "PowerShell"
           ],
           "type": "rss"
-        },
-        {
-          "title": "New Apple Business verification methods",
-          "link": "https://msendpointmgr.com/2026/09/23/new-apple-business-verification-methods/",
-          "pubDate": "2026-09-23T07:21:08.000Z",
-          "summary": "If you needed to stand up an Apple Business Manager from scratch before, you probably already heard of dun and bradstreet (aka D-U-N-S number) and know the world of pain that was to get it working. Applying for a D-U-N-S Number If you, like me, had no idea what that was, you could apply from […] The",
-          "author": "",
-          "categories": [
-            "Uncategorized",
-            "apple",
-            "apple abm"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:17.373Z",
+      "fetchedAt": "2026-12-16T20:50:11.902Z",
       "error": null
     },
     {
@@ -2108,7 +1738,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:17.314Z",
+      "fetchedAt": "2026-12-16T20:50:10.741Z",
       "error": null
     },
     {
@@ -2116,78 +1746,9 @@
       "label": "ccmexec.com - Jörgen Nilsson",
       "type": "rss",
       "url": "https://ccmexec.com/feed/",
-      "items": [
-        {
-          "title": "Finally we can Ignore Windows Update Group Policies",
-          "link": "https://ccmexec.com/2026/11/finally-we-can-ignore-windows-update-group-policies/",
-          "pubDate": "2026-11-04T13:58:00.000Z",
-          "summary": "Moving from Configuration Manager and WSUS to Windows Update for Business should be straightforward. Move the workload. Deploy an Update Ring. Target a Feature Update policy. Sit back and watch Windows install updates from Windows Update instead of WSUS/Configuration Manager. Except that’s not alway",
-          "author": "",
-          "categories": [
-            "Intune",
-            "Co-Management",
-            "Windows Update",
-            "Windows Update for Business"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Block SSH using Windows Firewall",
-          "link": "https://ccmexec.com/2026/10/block-ssh-using-windows-firewall/",
-          "pubDate": "2026-10-09T14:44:02.000Z",
-          "summary": "Windows 11, Microsoft Edge and many other products are increasingly secure. One big challenge that is not handled by Windows 11 Secure by default is LOLBins – Living On the Land Binaries. LOLBins (Living Off The Land Binaries) are legitimate Microsoft-signed executables that are built into Windows. ",
-          "author": "",
-          "categories": [
-            "Windows 11"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Windows 365 – Placing a Cloud PC Under Review",
-          "link": "https://ccmexec.com/2026/08/windows-365-placing-a-cloud-pc-under-review/",
-          "pubDate": "2026-08-28T08:57:32.000Z",
-          "summary": "Most organization have a process for collecting evidence from physical devices during a security incident. But what happens when the endpoint isn’t physical anymore?As more organization’s move workloads to Windows 365 Cloud PCs, security and incident response teams need a way to preserve evidence wh",
-          "author": "",
-          "categories": [
-            "General",
-            "Intune",
-            "Cloud PC",
-            "Place under review",
-            "Windows 365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Edge management service – extension monitoring",
-          "link": "https://ccmexec.com/2026/08/edge-management-service-extension-monitoring/",
-          "pubDate": "2026-08-17T08:01:37.000Z",
-          "summary": "Edge Management service provides some great insights and features that we don’t get when we manage Edge using Intune for example and the best thing it is Free.That is also why the Edge Management UI is in the Microsoft 365 Admin portal and not in the Intune portal. There are many interesting feature",
-          "author": "",
-          "categories": [
-            "Edge Management",
-            "General",
-            "Edge",
-            "Edge Management Service",
-            "Microsoft Edge"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Microsoft Intune Endpoint Privilege Management – Overview",
-          "link": "https://ccmexec.com/2026/06/microsoft-intune-endpoint-privilege-management-overview/",
-          "pubDate": "2026-06-14T14:44:18.000Z",
-          "summary": "Microsoft Intune Endpoint Privilege Management has been around for a couple of years now and address the challenge of removing local administrative privileges for users without interrupting productivity.In December 2025 Microsoft announced that they will add Microsoft Intune Endpoint Privilege Manag",
-          "author": "",
-          "categories": [
-            "Enterprise Mobility Suite",
-            "General",
-            "Intune"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:18.972Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:50:11.570Z",
+      "error": "HTTP 415"
     },
     {
       "id": "krebs",
@@ -2271,7 +1832,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:17.369Z",
+      "fetchedAt": "2026-12-16T20:50:10.774Z",
       "error": null
     },
     {
@@ -2327,7 +1888,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:19.066Z",
+      "fetchedAt": "2026-12-16T20:50:11.992Z",
       "error": null
     },
     {
@@ -2413,7 +1974,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:20.259Z",
+      "fetchedAt": "2026-12-16T20:50:13.067Z",
       "error": null
     },
     {
@@ -2499,7 +2060,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:19.052Z",
+      "fetchedAt": "2026-12-16T20:50:12.044Z",
       "error": null
     },
     {
@@ -2584,7 +2145,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:19.120Z",
+      "fetchedAt": "2026-12-16T20:50:12.040Z",
       "error": null
     },
     {
@@ -2639,7 +2200,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:20.291Z",
+      "fetchedAt": "2026-12-16T20:50:13.231Z",
       "error": null
     },
     {
@@ -2704,7 +2265,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:20.380Z",
+      "fetchedAt": "2026-12-16T20:50:13.195Z",
       "error": null
     },
     {
@@ -2713,6 +2274,21 @@
       "type": "rss",
       "url": "https://www.andykemp.com/feed/",
       "items": [
+        {
+          "title": "Turning It Into a Toolkit",
+          "link": "https://blog.andykemp.com/turning-it-into-a-toolkit/",
+          "pubDate": "2026-12-16T09:00:00.000Z",
+          "summary": "How my zero-touch Mac scripts fit together as a toolkit: the folders, the rules every script follows, the device standard, and what I'd do differently.",
+          "author": "",
+          "categories": [
+            "Intune",
+            "Mac OS",
+            "Microsoft Graph",
+            "PowerShell",
+            "Automation"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Keeping the Mac Patched for Cyber Essentials",
           "link": "https://blog.andykemp.com/keeping-the-mac-patched-for-cyber-essentials/",
@@ -2771,23 +2347,9 @@
             "Security"
           ],
           "type": "rss"
-        },
-        {
-          "title": "Deploying Mac Apps Through Graph",
-          "link": "https://blog.andykemp.com/deploying-mac-apps-through-graph/",
-          "pubDate": "2026-12-04T09:00:00.000Z",
-          "summary": "One PowerShell script to upload DMG, PKG and zip apps to Intune through Microsoft Graph, and the four problems that shaped it, including apps arriving \"damaged\".",
-          "author": "",
-          "categories": [
-            "Intune",
-            "Mac OS",
-            "Microsoft Graph",
-            "PowerShell"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:20.564Z",
+      "fetchedAt": "2026-12-16T20:50:13.679Z",
       "error": null
     },
     {
@@ -2796,55 +2358,9 @@
       "badge": "MVP",
       "type": "rss",
       "url": "https://conditionalaccess.uk/blog/feed/",
-      "items": [
-        {
-          "title": "Defender for Office tips and tricks guide",
-          "link": "https://conditionalaccess.uk/blog/defender-for-office-guide/",
-          "pubDate": "2026-08-07T00:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
-        },
-        {
-          "title": "Microsoft 365 Business Standard vs Business Premium",
-          "link": "https://conditionalaccess.uk/blog/microsoft-365-business-standard-vs-business-premium/",
-          "pubDate": "2026-07-07T00:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
-        },
-        {
-          "title": "Should I use Autopilot Device Preparation?",
-          "link": "https://conditionalaccess.uk/blog/should-i-use-autopilot-device-preparation/",
-          "pubDate": "2026-07-01T00:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
-        },
-        {
-          "title": "Microsoft 365 Tenant Security Checklist",
-          "link": "https://conditionalaccess.uk/blog/m365-tenant-security-checklist/",
-          "pubDate": "2026-06-20T00:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
-        },
-        {
-          "title": "Microsoft Defender is good enough",
-          "link": "https://conditionalaccess.uk/blog/microsoft-defender-is-good-enough/",
-          "pubDate": "2026-06-11T00:00:00.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:20.968Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:50:13.636Z",
+      "error": "HTTP 415"
     },
     {
       "id": "kandji",
@@ -2908,7 +2424,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.372Z",
+      "fetchedAt": "2026-12-16T20:50:14.116Z",
       "error": null
     },
     {
@@ -2989,7 +2505,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.675Z",
+      "fetchedAt": "2026-12-16T20:50:14.647Z",
       "error": null
     },
     {
@@ -3044,7 +2560,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.457Z",
+      "fetchedAt": "2026-12-16T20:50:14.510Z",
       "error": null
     },
     {
@@ -3053,7 +2569,7 @@
       "type": "rss",
       "url": "https://macadminmusings.com/feed.xml",
       "items": [],
-      "fetchedAt": "2026-12-16T09:07:21.107Z",
+      "fetchedAt": "2026-12-16T20:50:13.854Z",
       "error": "HTTP 403"
     },
     {
@@ -3134,7 +2650,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.732Z",
+      "fetchedAt": "2026-12-16T20:50:14.847Z",
       "error": null
     },
     {
@@ -3205,7 +2721,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.819Z",
+      "fetchedAt": "2026-12-16T20:50:14.775Z",
       "error": null
     },
     {
@@ -3290,7 +2806,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:21.874Z",
+      "fetchedAt": "2026-12-16T20:50:14.816Z",
       "error": null
     },
     {
@@ -3345,7 +2861,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.121Z",
+      "fetchedAt": "2026-12-16T20:50:15.053Z",
       "error": null
     },
     {
@@ -3429,7 +2945,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.254Z",
+      "fetchedAt": "2026-12-16T20:50:15.346Z",
       "error": null
     },
     {
@@ -3438,6 +2954,21 @@
       "type": "rss",
       "url": "https://themicrosoftcloudblog.com/feed.xml",
       "items": [
+        {
+          "title": "",
+          "link": "https://themicrosoftcloudblog.com/2026/12/when-the-vendor-asks-for-regulation-you-should-reassess-your-ai-governance-model/",
+          "pubDate": "2026-12-16T10:35:08.000Z",
+          "summary": "",
+          "author": "richard@themicrosoftcloudblog.com (Richard Hogan)",
+          "categories": [
+            "Podcast",
+            "AI",
+            "Governance",
+            "Architecture",
+            "Thought Leadership"
+          ],
+          "type": "rss"
+        },
         {
           "title": "",
           "link": "https://themicrosoftcloudblog.com/2026/12/softwareok-cleanup-is-an-incident-response-job/",
@@ -3491,22 +3022,9 @@
             "Governance"
           ],
           "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://themicrosoftcloudblog.com/2026/12/cowork-dlp-needs-classification-evidence-before-rollout/",
-          "pubDate": "2026-12-08T11:11:08.000Z",
-          "summary": "",
-          "author": "richard@themicrosoftcloudblog.com (Richard Hogan)",
-          "categories": [
-            "Quick Take",
-            "Security",
-            "Governance"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.563Z",
+      "fetchedAt": "2026-12-16T20:50:15.397Z",
       "error": null
     },
     {
@@ -3571,7 +3089,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/HkTF-5co2Qs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.275Z",
+      "fetchedAt": "2026-12-16T20:50:15.128Z",
       "error": null
     },
     {
@@ -3636,7 +3154,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/7Ec5hg7-lMM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.251Z",
+      "fetchedAt": "2026-12-16T20:50:15.234Z",
       "error": null
     },
     {
@@ -3701,7 +3219,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/2h376EupTOc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.627Z",
+      "fetchedAt": "2026-12-16T20:50:15.575Z",
       "error": null
     },
     {
@@ -3766,7 +3284,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/oejVnhPKLWs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.659Z",
+      "fetchedAt": "2026-12-16T20:50:15.850Z",
       "error": null
     },
     {
@@ -3831,7 +3349,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/dxP5pPMVjVU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.675Z",
+      "fetchedAt": "2026-12-16T20:50:15.550Z",
       "error": null
     },
     {
@@ -3896,7 +3414,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/EZB61c67Zk0/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.685Z",
+      "fetchedAt": "2026-12-16T20:50:15.869Z",
       "error": null
     },
     {
@@ -3961,7 +3479,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/yJZ5QqBhCw8/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.799Z",
+      "fetchedAt": "2026-12-16T20:50:16.119Z",
       "error": null
     },
     {
@@ -4027,7 +3545,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/H48lWXcFkHg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.692Z",
+      "fetchedAt": "2026-12-16T20:50:15.880Z",
       "error": null
     },
     {
@@ -4036,6 +3554,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5CI6Etl3fmyhcmxovhowtw",
       "items": [
+        {
+          "title": "NemesIIS Emergency Patch, Microsoft's AI Warning & HDD Shortages!",
+          "link": "https://www.youtube.com/watch?v=UOvkASHBLc4",
+          "pubDate": "2026-12-16T19:00:20.000Z",
+          "summary": "On this week's episode of the 5 Bytes Podcast, I cover Microsoft's emergency patch for the actively exploited NemesIIS vulnerability, the widespread fallout from attacks, including a confirmed breach at Trend Micro, and Microsoft's Brad Smith warning of a potential AI-related catastrophe. I also cov",
+          "author": "5bytespodcast",
+          "categories": [],
+          "type": "video",
+          "videoId": "UOvkASHBLc4",
+          "thumbnail": "https://i2.ytimg.com/vi/UOvkASHBLc4/hqdefault.jpg"
+        },
         {
           "title": "Thousands Compromised in Active IIS Attacks!",
           "link": "https://www.youtube.com/shorts/hGmivQzEEA4",
@@ -4079,20 +3608,9 @@
           "type": "video",
           "videoId": "sIw2ziqcYr0",
           "thumbnail": "https://i4.ytimg.com/vi/sIw2ziqcYr0/hqdefault.jpg"
-        },
-        {
-          "title": "What's Coming for Windows 365 #windows365 #microsoftignite",
-          "link": "https://www.youtube.com/shorts/ci7mVwXBJrQ",
-          "pubDate": "2026-11-25T21:31:54.000Z",
-          "summary": "During Microsoft Ignite 2026, several announcements were made about Windows 365",
-          "author": "5bytespodcast",
-          "categories": [],
-          "type": "video",
-          "videoId": null,
-          "thumbnail": "https://i4.ytimg.com/vi/ci7mVwXBJrQ/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.745Z",
+      "fetchedAt": "2026-12-16T20:50:16.076Z",
       "error": null
     },
     {
@@ -4157,7 +3675,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/xahmd_OmiuU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.766Z",
+      "fetchedAt": "2026-12-16T20:50:16.028Z",
       "error": null
     },
     {
@@ -4223,7 +3741,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/u9dXm9My_wM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.882Z",
+      "fetchedAt": "2026-12-16T20:50:16.399Z",
       "error": null
     },
     {
@@ -4289,7 +3807,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/zAXUKF_mYTg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.869Z",
+      "fetchedAt": "2026-12-16T20:50:16.308Z",
       "error": null
     },
     {
@@ -4355,7 +3873,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/hEqmaWBj6aI/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.865Z",
+      "fetchedAt": "2026-12-16T20:50:16.333Z",
       "error": null
     },
     {
@@ -4364,6 +3882,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT9BKiLpbO1pGxXsU1-_zBg",
       "items": [
+        {
+          "title": "Patch My PC Security Hardening: Multi-Admin Approval with PIM",
+          "link": "https://www.youtube.com/watch?v=Eu30cKFlJhE",
+          "pubDate": "2026-12-16T14:45:17.000Z",
+          "summary": "Learn how to lock down your Patch My PC Cloud portal using Microsoft Entra ID groups, Enterprise App assignment restrictions, and Privileged Identity Management (PIM). In this video, Maurice and Jordan demonstrate how to enforce a \"look, don't touch\" security model by assigning admins to a Read-Only",
+          "author": "Patch My PC",
+          "categories": [],
+          "type": "video",
+          "videoId": "Eu30cKFlJhE",
+          "thumbnail": "https://i2.ytimg.com/vi/Eu30cKFlJhE/hqdefault.jpg"
+        },
         {
           "title": "Patch My PC Security Hardening: Managing Graph Permissions, Conditional Access & PIM",
           "link": "https://www.youtube.com/watch?v=C-fuTh7YoPg",
@@ -4407,20 +3936,9 @@
           "type": "video",
           "videoId": null,
           "thumbnail": "https://i3.ytimg.com/vi/rXYWryxLma4/hqdefault.jpg"
-        },
-        {
-          "title": "Microsoft IIS & ASP.NET Framework Zero-Day: What Admins Need to Know",
-          "link": "https://www.youtube.com/shorts/sPU6sd3t9b4",
-          "pubDate": "2026-12-11T23:30:15.000Z",
-          "summary": "A critical zero-day vulnerability known as NemesIIS is putting Windows Servers running Microsoft IIS and ASP.NET Framework at risk of unauthenticated remote code execution. Here is what IT admins need to know about how this flaw works and why it is so dangerous. Unlike ASP.NET Core, older .NET Frame",
-          "author": "Patch My PC",
-          "categories": [],
-          "type": "video",
-          "videoId": null,
-          "thumbnail": "https://i4.ytimg.com/vi/sPU6sd3t9b4/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.868Z",
+      "fetchedAt": "2026-12-16T20:50:16.315Z",
       "error": null
     },
     {
@@ -4486,7 +4004,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/udbGBfYXOWg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.008Z",
+      "fetchedAt": "2026-12-16T20:50:16.564Z",
       "error": null
     },
     {
@@ -4551,7 +4069,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/i8pc61XHnJU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.941Z",
+      "fetchedAt": "2026-12-16T20:50:16.962Z",
       "error": null
     },
     {
@@ -4616,7 +4134,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/4e7RrzsKbfc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.951Z",
+      "fetchedAt": "2026-12-16T20:50:16.899Z",
       "error": null
     },
     {
@@ -4681,7 +4199,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/e1yehdbIJqI/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:22.958Z",
+      "fetchedAt": "2026-12-16T20:50:16.606Z",
       "error": null
     },
     {
@@ -4746,7 +4264,7 @@
           "thumbnail": "https://i3.ytimg.com/vi/nTpjzkWYWBA/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.066Z",
+      "fetchedAt": "2026-12-16T20:50:17.238Z",
       "error": null
     },
     {
@@ -4811,7 +4329,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/TDUWFZExM1k/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.065Z",
+      "fetchedAt": "2026-12-16T20:50:17.204Z",
       "error": null
     },
     {
@@ -4876,7 +4394,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/SXp8t-PyPhs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.073Z",
+      "fetchedAt": "2026-12-16T20:50:17.192Z",
       "error": null
     },
     {
@@ -4941,7 +4459,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/Gix3W_FNhsM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.091Z",
+      "fetchedAt": "2026-12-16T20:50:17.205Z",
       "error": null
     },
     {
@@ -4951,7 +4469,7 @@
       "badge": "Nerdio",
       "url": "https://getnerdio.com/resources/feed/",
       "items": [],
-      "fetchedAt": "2026-12-16T09:07:23.143Z",
+      "fetchedAt": "2026-12-16T20:50:17.326Z",
       "error": "HTTP 403"
     },
     {
@@ -4961,7 +4479,7 @@
       "badge": "Recast Software",
       "url": "https://www.recastsoftware.com/blog/feed/",
       "items": [],
-      "fetchedAt": "2026-12-16T09:07:23.561Z",
+      "fetchedAt": "2026-12-16T20:50:17.358Z",
       "error": null
     },
     {
@@ -4986,7 +4504,7 @@
           "title": "Patch My PC Publisher Preview Version 3.26.12032 Released",
           "link": "https://patchmypc.com/release-notes/preview-release/patch-my-pc-publisher-preview-version-3-26-12032-released/?utm_term=rss",
           "pubDate": "2026-12-09T19:06:06.000Z",
-          "summary": "This release contains a variety of features, improvements, and fixes, as noted below. Features Improvements Fixes The post Patch My PC Publisher Preview Version 3.26.12032 Released appeared first on Patch My PC. ]]>",
+          "summary": "This release contains a variety of features, improvements, and fixes, as noted below. Features Adds configurable Intune device restart behavior for applications and updates, globally or per product. Includes staging status in Package Details CSV exports. Shows each Intune tenant name in schedule ten",
           "author": "",
           "categories": [
             "Preview Release"
@@ -5027,7 +4545,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:24.454Z",
+      "fetchedAt": "2026-12-16T20:50:19.500Z",
       "error": null
     },
     {
@@ -5083,7 +4601,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:23.153Z",
+      "fetchedAt": "2026-12-16T20:50:17.408Z",
       "error": null
     },
     {
@@ -5112,7 +4630,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:24.887Z",
+      "fetchedAt": "2026-12-16T20:50:20.179Z",
       "error": null
     },
     {
@@ -5168,7 +4686,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:24.467Z",
+      "fetchedAt": "2026-12-16T20:50:19.626Z",
       "error": null
     },
     {
@@ -5178,7 +4696,7 @@
       "badge": "Microsoft",
       "url": "https://learn.microsoft.com/api/search/rss?search=%22%2Fintune%2Fintune-service%2Ffundamentals%2Fin-development%22&locale=en-us&%24filter=%28category+eq+%27Documentation%27%29",
       "items": [],
-      "fetchedAt": "2026-12-16T09:07:24.680Z",
+      "fetchedAt": "2026-12-16T20:50:19.774Z",
       "error": null
     },
     {
@@ -5234,7 +4752,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:24.589Z",
+      "fetchedAt": "2026-12-16T20:50:19.652Z",
       "error": null
     },
     {
@@ -5248,7 +4766,7 @@
           "title": "What's new in Microsoft Intune - Microsoft Intune",
           "link": "https://learn.microsoft.com/en-us/intune/whats-new/",
           "pubDate": "2026-12-14T18:35:00.000Z",
-          "summary": "What's new in Microsoft Intune Summ... Week of December 7, 2026 Advanced capabilities (formerly \"Microsoft Intune Suite\") New Remote Help for Windows attended version available Remote Help for Windows version 5.2.1284.0 for attended support is now available. Device configuration New and updated sett",
+          "summary": "Documentation index: https://learn.microsoft.com/llms.txt What's new in Microsoft Intune Summarize this article for me In this article Learn what's new each week in Microsoft Intune. You can also read: Important notices Past releases in the What's new archive Information about how Int... Week of Dec",
           "author": "",
           "categories": [],
           "type": "official"
@@ -5263,7 +4781,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:24.900Z",
+      "fetchedAt": "2026-12-16T20:50:20.371Z",
       "error": null
     },
     {
@@ -5319,7 +4837,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:29.290Z",
+      "fetchedAt": "2026-12-16T20:50:24.888Z",
       "error": null
     },
     {
@@ -5375,7 +4893,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:25.224Z",
+      "fetchedAt": "2026-12-16T20:50:21.310Z",
       "error": null
     },
     {
@@ -5430,7 +4948,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:25.058Z",
+      "fetchedAt": "2026-12-16T20:50:20.263Z",
       "error": null
     },
     {
@@ -5485,7 +5003,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:29.430Z",
+      "fetchedAt": "2026-12-16T20:50:24.951Z",
       "error": null
     },
     {
@@ -5540,7 +5058,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:29.335Z",
+      "fetchedAt": "2026-12-16T20:50:24.950Z",
       "error": null
     },
     {
@@ -5548,65 +5066,9 @@
       "label": "MacAdmins Podcast",
       "type": "audio",
       "url": "https://podcast.macadmins.org/feed/",
-      "items": [
-        {
-          "title": "Episode 488: Superman 6.0 with Kevin M. White",
-          "link": "https://podcast.macadmins.org/2026/12/10/episode-488-superman-6-0-with-kevin-m-white/",
-          "pubDate": "2026-12-10T10:58:12.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
-        },
-        {
-          "title": "Episode 487: David Acland and a new compliance product",
-          "link": "https://podcast.macadmins.org/2026/12/02/episode-487-david-acland-and-a-new-compliance-product/",
-          "pubDate": "2026-12-02T10:55:57.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
-        },
-        {
-          "title": "Episode 486: Preetham Gurram and Embedded Device Management for a new era",
-          "link": "https://podcast.macadmins.org/2026/11/22/episode-486-preetham-gurram-and-embedded-device-management-for-a-new-era/",
-          "pubDate": "2026-11-22T10:19:20.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
-        },
-        {
-          "title": "Episode 485: Just Us",
-          "link": "https://podcast.macadmins.org/2026/11/13/episode-485-just-us/",
-          "pubDate": "2026-11-14T01:02:29.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
-        },
-        {
-          "title": "Episode 484: Trust and safety in the age of AI",
-          "link": "https://podcast.macadmins.org/2026/11/06/episode-484-trust-and-safety-in-the-age-of-ai/",
-          "pubDate": "2026-11-07T00:49:54.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "Episodes"
-          ],
-          "type": "audio"
-        }
-      ],
-      "fetchedAt": "2026-12-16T09:07:32.983Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-16T20:50:32.975Z",
+      "error": "Timeout after 8000ms"
     },
     {
       "id": "pod-cloudywithachanceofinsights",
@@ -5660,7 +5122,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-16T09:07:29.551Z",
+      "fetchedAt": "2026-12-16T20:50:24.962Z",
       "error": null
     }
   ]
