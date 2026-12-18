@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:43:39.300Z",
+  "generatedAt": "2026-12-18T20:20:39.502Z",
   "feeds": [
     {
       "id": "tiagocarvalho",
@@ -63,7 +63,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:17.263Z",
+      "fetchedAt": "2026-12-18T20:20:08.230Z",
       "error": null
     },
     {
@@ -138,7 +138,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:17.172Z",
+      "fetchedAt": "2026-12-18T20:20:08.082Z",
       "error": null
     },
     {
@@ -193,7 +193,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:17.275Z",
+      "fetchedAt": "2026-12-18T20:20:08.481Z",
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "type": "rss",
       "url": "https://modernworkspacehub.com/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:17.432Z",
+      "fetchedAt": "2026-12-18T20:20:08.647Z",
       "error": "HTTP 415"
     },
     {
@@ -210,43 +210,9 @@
       "label": "shchetkin.dev - Andrei Shchetkin",
       "type": "rss",
       "url": "https://shchetkin.dev/rss/",
-      "items": [
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/reverse-engineering-the-intune-portal-the-ai-enabled-cloud-pc-report/",
-          "pubDate": "2026-08-02T12:06:31.000Z",
-          "summary": "In this article we will get a Windows 365 report from Microsoft Graph that is not in the Graph documentation the AI-enabled Cloud PC report.The portal shows that report every time you open it, so an API for it must exist. It is just not documented anywhere. The]]>",
-          "author": "",
-          "categories": [
-            "Graph API"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/windows-365-migration-graph-api/",
-          "pubDate": "2026-06-06T14:08:37.000Z",
-          "summary": "In this article we're going to figure out how to migrate almost any Azure-based VM into a Windows 365 Cloud PC using the Microsoft Graph beta migration API.PrerequisitesI assume you're familiar with Microsoft Graph API, Entra ID, Cloud PC, and Provisioning Policies.What]]>",
-          "author": "",
-          "categories": [
-            "w365"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://shchetkin.dev/the-complete-windows-365-graph-api-developer-guide/",
-          "pubDate": "2025-12-23T15:09:22.000Z",
-          "summary": "Managing Windows 365 Cloud PCs at scale demands more than clicking through the Intune portal. If you're automating provisioning policies, building CI/CD pipelines for Cloud PC deployments, or integrating Windows 365 into your infrastructure-as-code workflows, the Microsoft Graph API is your only pat",
-          "author": "",
-          "categories": [
-            "w365"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-18T14:43:18.295Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-18T20:20:16.742Z",
+      "error": "Timeout after 8000ms"
     },
     {
       "id": "emsroute",
@@ -331,7 +297,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:17.526Z",
+      "fetchedAt": "2026-12-18T20:20:08.761Z",
       "error": null
     },
     {
@@ -340,7 +306,7 @@
       "type": "rss",
       "url": "https://petervanderwoude.nl/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:18.003Z",
+      "fetchedAt": "2026-12-18T20:20:09.338Z",
       "error": "HTTP 415"
     },
     {
@@ -350,7 +316,7 @@
       "type": "rss",
       "url": "https://www.manishbangia.com/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:19.560Z",
+      "fetchedAt": "2026-12-18T20:20:09.801Z",
       "error": "HTTP 415"
     },
     {
@@ -432,7 +398,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:19.765Z",
+      "fetchedAt": "2026-12-18T20:20:17.077Z",
       "error": null
     },
     {
@@ -442,6 +408,17 @@
       "type": "rss",
       "url": "https://powershellisfun.com/feed/",
       "items": [
+        {
+          "title": "Using the ExcludeProperty Parameter introduced in PowerShell v7.7",
+          "link": "https://powershellisfun.com/2026/12/18/using-the-excludeproperty-parameter-introduced-in-powershell-v7-7/",
+          "pubDate": "2026-12-18T17:06:50.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [
+            "PowerShell"
+          ],
+          "type": "rss"
+        },
         {
           "title": "Using PowerShell scripts on macOS Devices in Intune instead of sh or zsh scripts",
           "link": "https://powershellisfun.com/2026/12/10/using-powershell-scripts-on-macos-devices-in-intune-instead-of-sh-or-zsh-scripts/",
@@ -488,20 +465,9 @@
             "PowerShell"
           ],
           "type": "rss"
-        },
-        {
-          "title": "PowerShell v7.7 GA release and the end of the MSI installer?",
-          "link": "https://powershellisfun.com/2026/11/13/powershell-v7-7-ga-release-and-the-end-of-the-msi-installer/",
-          "pubDate": "2026-11-13T19:07:48.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [
-            "PowerShell"
-          ],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:19.618Z",
+      "fetchedAt": "2026-12-18T20:20:16.863Z",
       "error": null
     },
     {
@@ -568,7 +534,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.072Z",
+      "fetchedAt": "2026-12-18T20:20:17.361Z",
       "error": null
     },
     {
@@ -638,7 +604,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:19.702Z",
+      "fetchedAt": "2026-12-18T20:20:16.940Z",
       "error": null
     },
     {
@@ -648,7 +614,7 @@
       "type": "rss",
       "url": "https://dominiekverham.com/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:20.474Z",
+      "fetchedAt": "2026-12-18T20:20:18.042Z",
       "error": "HTTP 415"
     },
     {
@@ -731,7 +697,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.219Z",
+      "fetchedAt": "2026-12-18T20:20:17.503Z",
       "error": null
     },
     {
@@ -805,7 +771,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.553Z",
+      "fetchedAt": "2026-12-18T20:20:17.810Z",
       "error": null
     },
     {
@@ -887,7 +853,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.268Z",
+      "fetchedAt": "2026-12-18T20:20:17.622Z",
       "error": null
     },
     {
@@ -953,7 +919,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:21.401Z",
+      "fetchedAt": "2026-12-18T20:20:19.421Z",
       "error": null
     },
     {
@@ -1023,7 +989,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.667Z",
+      "fetchedAt": "2026-12-18T20:20:18.416Z",
       "error": null
     },
     {
@@ -1033,7 +999,7 @@
       "type": "rss",
       "url": "https://skiptotheendpoint.co.uk/rss",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:20.676Z",
+      "fetchedAt": "2026-12-18T20:20:18.182Z",
       "error": "HTTP 403"
     },
     {
@@ -1088,7 +1054,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:20.692Z",
+      "fetchedAt": "2026-12-18T20:20:18.253Z",
       "error": null
     },
     {
@@ -1153,7 +1119,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:21.701Z",
+      "fetchedAt": "2026-12-18T20:20:19.693Z",
       "error": null
     },
     {
@@ -1238,7 +1204,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:21.473Z",
+      "fetchedAt": "2026-12-18T20:20:19.515Z",
       "error": null
     },
     {
@@ -1310,7 +1276,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:22.020Z",
+      "fetchedAt": "2026-12-18T20:20:20.609Z",
       "error": null
     },
     {
@@ -1388,7 +1354,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.133Z",
+      "fetchedAt": "2026-12-18T20:20:21.681Z",
       "error": null
     },
     {
@@ -1465,7 +1431,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.567Z",
+      "fetchedAt": "2026-12-18T20:20:22.386Z",
       "error": null
     },
     {
@@ -1543,7 +1509,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.599Z",
+      "fetchedAt": "2026-12-18T20:20:22.074Z",
       "error": null
     },
     {
@@ -1552,65 +1518,9 @@
       "badge": "MVP",
       "type": "rss",
       "url": "https://www.deploymentresearch.com/feed",
-      "items": [
-        {
-          "title": "DocumentDeployR: DeployR Documentation Made Easy",
-          "link": "https://www.deploymentresearch.com/documentdeployr-deployr-documentation-made-easy/",
-          "pubDate": "2026-12-10T22:49:36.000Z",
-          "summary": "If you work with ConfigMgr, you probably know the DocumentCMCB script: run it, and you get a report of your entire site. I wanted the same for DeployR, so I wrote DocumentDeployR. It is a free PowerShell script (MIT license) that you run on your DeployR server. It documents DeployR and the rest of t",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "CMPivot Query for CVE-2026-105519 Patch Status",
-          "link": "https://www.deploymentresearch.com/cmpivot-query-for-cve-2026-105519-patch-status/",
-          "pubDate": "2026-12-10T22:44:08.000Z",
-          "summary": "As we continue the week of patches I've been looking for any tools I can to help make our lives the slightest bit easier. Below you will find a CMPivot query for any servers that have IIS installed and the status of if they're patched to the appropriate build for their OS. The query looks […] The po",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Links from our sessions at MMS Midway 2026",
-          "link": "https://www.deploymentresearch.com/links-from-our-sessions-at-mms-midway-2026/",
-          "pubDate": "2026-11-06T23:15:56.000Z",
-          "summary": "As mentioned during our sessions at MMS Midway, links shared can be found below. Thank you to all that joined us, and we hope to see you at a future event! You can find upcoming MMS conferences here: https://mmsmoa.com/ Windows Autopilot Back to Basics Forward to Excellence, Monday, October 26, 10 a",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Adding Drivers During Windows 11 Inplace Upgrades with ConfigMgr Task Sequences",
-          "link": "https://www.deploymentresearch.com/adding-drivers-during-windows-11-inplace-upgrades-with-configmgr-task-sequences/",
-          "pubDate": "2026-10-30T14:35:08.000Z",
-          "summary": "When upgrading/servicing either Windows 10 or older Windows 11 versions to newer versions, your various modules is going to fall into one of four driver scenarios: Do nothing. Means that whatever driver that is there will happily work with the new Windows version. VMs often fall into this category, ",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        },
-        {
-          "title": "Using Avalonia UI in DeployR Task Sequences",
-          "link": "https://www.deploymentresearch.com/using-avalonia-ui-in-deployr-task-sequences/",
-          "pubDate": "2026-09-01T07:59:38.000Z",
-          "summary": "Lately, I’ve been doing some testing with Avalonia UI and PowerShell in DeployR, and one of the things I wanted to try was a simple dialog for entering a computer name during a task sequence. The result is a PowerShell script that dynamically creates an Avalonia form and returns the computer name en",
-          "author": "",
-          "categories": [
-            "Uncategorized"
-          ],
-          "type": "rss"
-        }
-      ],
-      "fetchedAt": "2026-12-18T14:43:23.686Z",
-      "error": null
+      "items": [],
+      "fetchedAt": "2026-12-18T20:20:21.810Z",
+      "error": "HTTP 202"
     },
     {
       "id": "mattzaske",
@@ -1664,7 +1574,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.575Z",
+      "fetchedAt": "2026-12-18T20:20:22.019Z",
       "error": null
     },
     {
@@ -1744,7 +1654,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:24.294Z",
+      "fetchedAt": "2026-12-18T20:20:23.462Z",
       "error": null
     },
     {
@@ -1830,7 +1740,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.743Z",
+      "fetchedAt": "2026-12-18T20:20:22.491Z",
       "error": null
     },
     {
@@ -1839,7 +1749,7 @@
       "type": "rss",
       "url": "https://ccmexec.com/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:24.234Z",
+      "fetchedAt": "2026-12-18T20:20:23.213Z",
       "error": "HTTP 415"
     },
     {
@@ -1924,7 +1834,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:23.834Z",
+      "fetchedAt": "2026-12-18T20:20:22.578Z",
       "error": null
     },
     {
@@ -1980,7 +1890,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:24.454Z",
+      "fetchedAt": "2026-12-18T20:20:23.567Z",
       "error": null
     },
     {
@@ -2066,7 +1976,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:25.328Z",
+      "fetchedAt": "2026-12-18T20:20:24.556Z",
       "error": null
     },
     {
@@ -2152,7 +2062,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:24.417Z",
+      "fetchedAt": "2026-12-18T20:20:23.621Z",
       "error": null
     },
     {
@@ -2237,7 +2147,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:24.441Z",
+      "fetchedAt": "2026-12-18T20:20:23.661Z",
       "error": null
     },
     {
@@ -2292,7 +2202,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:25.429Z",
+      "fetchedAt": "2026-12-18T20:20:24.632Z",
       "error": null
     },
     {
@@ -2357,7 +2267,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:25.500Z",
+      "fetchedAt": "2026-12-18T20:20:24.907Z",
       "error": null
     },
     {
@@ -2441,7 +2351,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:25.986Z",
+      "fetchedAt": "2026-12-18T20:20:25.188Z",
       "error": null
     },
     {
@@ -2451,7 +2361,7 @@
       "type": "rss",
       "url": "https://conditionalaccess.uk/blog/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:25.670Z",
+      "fetchedAt": "2026-12-18T20:20:25.099Z",
       "error": "HTTP 415"
     },
     {
@@ -2516,7 +2426,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.392Z",
+      "fetchedAt": "2026-12-18T20:20:25.524Z",
       "error": null
     },
     {
@@ -2597,7 +2507,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.552Z",
+      "fetchedAt": "2026-12-18T20:20:26.308Z",
       "error": null
     },
     {
@@ -2606,6 +2516,15 @@
       "type": "rss",
       "url": "https://macadmins.news/rss",
       "items": [
+        {
+          "title": "",
+          "link": "https://www.macadmins.news/432/",
+          "pubDate": "2026-12-18T15:25:36.000Z",
+          "summary": "",
+          "author": "",
+          "categories": [],
+          "type": "rss"
+        },
         {
           "title": "",
           "link": "https://www.macadmins.news/431/",
@@ -2641,18 +2560,9 @@
           "author": "",
           "categories": [],
           "type": "rss"
-        },
-        {
-          "title": "",
-          "link": "https://www.macadmins.news/427/",
-          "pubDate": "2026-11-13T13:49:46.000Z",
-          "summary": "",
-          "author": "",
-          "categories": [],
-          "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.594Z",
+      "fetchedAt": "2026-12-18T20:20:26.072Z",
       "error": null
     },
     {
@@ -2661,7 +2571,7 @@
       "type": "rss",
       "url": "https://macadminmusings.com/feed.xml",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:26.176Z",
+      "fetchedAt": "2026-12-18T20:20:25.341Z",
       "error": "HTTP 403"
     },
     {
@@ -2742,7 +2652,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.662Z",
+      "fetchedAt": "2026-12-18T20:20:26.423Z",
       "error": null
     },
     {
@@ -2813,7 +2723,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.762Z",
+      "fetchedAt": "2026-12-18T20:20:26.443Z",
       "error": null
     },
     {
@@ -2898,7 +2808,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:26.820Z",
+      "fetchedAt": "2026-12-18T20:20:26.460Z",
       "error": null
     },
     {
@@ -2907,7 +2817,7 @@
       "type": "rss",
       "url": "https://z-nerd.com/index.xml",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:27.067Z",
+      "fetchedAt": "2026-12-18T20:20:26.651Z",
       "error": "HTTP 415"
     },
     {
@@ -2991,7 +2901,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.255Z",
+      "fetchedAt": "2026-12-18T20:20:26.758Z",
       "error": null
     },
     {
@@ -3066,7 +2976,7 @@
           "type": "rss"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.507Z",
+      "fetchedAt": "2026-12-18T20:20:26.986Z",
       "error": null
     },
     {
@@ -3131,7 +3041,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/HkTF-5co2Qs/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.199Z",
+      "fetchedAt": "2026-12-18T20:20:26.863Z",
       "error": null
     },
     {
@@ -3196,7 +3106,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/7Ec5hg7-lMM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.264Z",
+      "fetchedAt": "2026-12-18T20:20:27.583Z",
       "error": null
     },
     {
@@ -3205,6 +3115,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZyoqZ4exJvoibmTKJrQ-dQ",
       "items": [
+        {
+          "title": "Can customers fork Fleet?",
+          "link": "https://www.youtube.com/watch?v=ejEpaprGW78",
+          "pubDate": "2026-12-18T17:47:30.000Z",
+          "summary": "",
+          "author": "Fleet",
+          "categories": [],
+          "type": "video",
+          "videoId": "ejEpaprGW78",
+          "thumbnail": "https://i2.ytimg.com/vi/ejEpaprGW78/hqdefault.jpg"
+        },
         {
           "title": "Entra PSSO - UserSecureEnclaveKey",
           "link": "https://www.youtube.com/watch?v=9OBExD5Lnlk",
@@ -3248,20 +3169,9 @@
           "type": "video",
           "videoId": "QJNpKB2yNmE",
           "thumbnail": "https://i2.ytimg.com/vi/QJNpKB2yNmE/hqdefault.jpg"
-        },
-        {
-          "title": "The trust gap in endpoint management why automation is about to expose it",
-          "link": "https://www.youtube.com/watch?v=2h376EupTOc",
-          "pubDate": "2026-11-20T18:27:40.000Z",
-          "summary": "",
-          "author": "Fleet",
-          "categories": [],
-          "type": "video",
-          "videoId": "2h376EupTOc",
-          "thumbnail": "https://i3.ytimg.com/vi/2h376EupTOc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.573Z",
+      "fetchedAt": "2026-12-18T20:20:27.772Z",
       "error": null
     },
     {
@@ -3326,7 +3236,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/pcaRDz02khY/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.668Z",
+      "fetchedAt": "2026-12-18T20:20:27.811Z",
       "error": null
     },
     {
@@ -3391,7 +3301,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/dxP5pPMVjVU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.660Z",
+      "fetchedAt": "2026-12-18T20:20:28.578Z",
       "error": null
     },
     {
@@ -3456,7 +3366,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/EZB61c67Zk0/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.593Z",
+      "fetchedAt": "2026-12-18T20:20:28.377Z",
       "error": null
     },
     {
@@ -3521,7 +3431,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/yJZ5QqBhCw8/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.766Z",
+      "fetchedAt": "2026-12-18T20:20:28.856Z",
       "error": null
     },
     {
@@ -3531,6 +3441,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpIn7ox7j7bH_OFj7tYouOQ",
       "items": [
+        {
+          "title": "Azure Weekly Update - 18th December 2026",
+          "link": "https://www.youtube.com/watch?v=jlJur2uREQg",
+          "pubDate": "2026-12-18T16:13:32.000Z",
+          "summary": "Really quick update! 🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there! ▬▬▬▬▬▬ C H A P T E R S ⏰ ▬▬▬▬▬▬ 00:00 - Introduction 00:14 - New videos 00:51 - NSP inbound access rules Service Tag support 01:31 - Database for PostgreSQL storage autogrow f",
+          "author": "John Savill's Technical Training",
+          "categories": [],
+          "type": "video",
+          "videoId": "jlJur2uREQg",
+          "thumbnail": "https://i3.ytimg.com/vi/jlJur2uREQg/hqdefault.jpg"
+        },
         {
           "title": "What is Hybrid Cryptography?",
           "link": "https://www.youtube.com/watch?v=M9MIHR2L67s",
@@ -3574,20 +3495,9 @@
           "type": "video",
           "videoId": "ifgmdoPUaQA",
           "thumbnail": "https://i2.ytimg.com/vi/ifgmdoPUaQA/hqdefault.jpg"
-        },
-        {
-          "title": "Azure Weekly Update - 4th December 2026",
-          "link": "https://www.youtube.com/watch?v=H48lWXcFkHg",
-          "pubDate": "2026-12-04T09:03:55.000Z",
-          "summary": "Quick update from Mexico City! 🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there! ▬▬▬▬▬▬ C H A P T E R S ⏰ ▬▬▬▬▬▬ 0:00 - Introduction 0:22 - New videos 1:11 - Azure Virtual network routing appliance shared capacity 2:10 - Azure File Sync new regio",
-          "author": "John Savill's Technical Training",
-          "categories": [],
-          "type": "video",
-          "videoId": "H48lWXcFkHg",
-          "thumbnail": "https://i1.ytimg.com/vi/H48lWXcFkHg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.739Z",
+      "fetchedAt": "2026-12-18T20:20:28.808Z",
       "error": null
     },
     {
@@ -3652,7 +3562,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/sIw2ziqcYr0/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.725Z",
+      "fetchedAt": "2026-12-18T20:20:28.782Z",
       "error": null
     },
     {
@@ -3717,7 +3627,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/xahmd_OmiuU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.741Z",
+      "fetchedAt": "2026-12-18T20:20:28.826Z",
       "error": null
     },
     {
@@ -3783,7 +3693,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/u9dXm9My_wM/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.892Z",
+      "fetchedAt": "2026-12-18T20:20:29.605Z",
       "error": null
     },
     {
@@ -3849,7 +3759,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/hI_SZppJu3I/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.825Z",
+      "fetchedAt": "2026-12-18T20:20:29.580Z",
       "error": null
     },
     {
@@ -3915,7 +3825,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/I7lHZkjECt4/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.845Z",
+      "fetchedAt": "2026-12-18T20:20:29.471Z",
       "error": null
     },
     {
@@ -3924,6 +3834,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT9BKiLpbO1pGxXsU1-_zBg",
       "items": [
+        {
+          "title": "Patch My PC Security Hardening: Entra ID Passkeys & Intune Multi-Admin Approval",
+          "link": "https://www.youtube.com/watch?v=3xttbin4rg0",
+          "pubDate": "2026-12-18T15:45:39.000Z",
+          "summary": "Securing your application management tools is critical to preventing unauthorized deployments and tenant-wide incidents. In this video, we walk through how to harden access to the Patch My PC Cloud portal using Microsoft Entra ID Conditional Access policies and explain how Microsoft Intune Multi-Adm",
+          "author": "Patch My PC",
+          "categories": [],
+          "type": "video",
+          "videoId": "3xttbin4rg0",
+          "thumbnail": "https://i4.ytimg.com/vi/3xttbin4rg0/hqdefault.jpg"
+        },
         {
           "title": "Patch My PC Security Hardening: Multi-Admin Approval with PIM",
           "link": "https://www.youtube.com/watch?v=Eu30cKFlJhE",
@@ -3967,20 +3888,9 @@
           "type": "video",
           "videoId": null,
           "thumbnail": "https://i1.ytimg.com/vi/DcgVnwR6WtE/hqdefault.jpg"
-        },
-        {
-          "title": "This Compromised Microsoft Package Leaves Malware Behind",
-          "link": "https://www.youtube.com/shorts/rXYWryxLma4",
-          "pubDate": "2026-12-12T00:00:09.000Z",
-          "summary": "A brief supply chain attack hit Microsoft’s official Python CLI package (agent-framework), swapping it for a malicious version for a few hours. Here is what IT admins and developers need to know to check if your system was exposed. Instead of compromising the source code repository directly, attacke",
-          "author": "Patch My PC",
-          "categories": [],
-          "type": "video",
-          "videoId": null,
-          "thumbnail": "https://i3.ytimg.com/vi/rXYWryxLma4/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.822Z",
+      "fetchedAt": "2026-12-18T20:20:29.407Z",
       "error": null
     },
     {
@@ -3990,6 +3900,17 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuB24cID6NnypDWSLe4gfqA",
       "items": [
+        {
+          "title": "Automate Document Processing with Confidence Scores and Human Review #shorts",
+          "link": "https://www.youtube.com/shorts/YZsJFVQ1G3M",
+          "pubDate": "2026-12-18T20:04:31.000Z",
+          "summary": "Full video: https://youtu.be/dPi5pt4Ecys Confidence scores route uncertain extracted fields to a review list, helping automate content processing while keeping people involved where verification matters. #AI901 #AzureAI #Microsoft #Foundry #ITCertification #MVPBuzz",
+          "author": "Travis Roberts",
+          "categories": [],
+          "type": "video",
+          "videoId": null,
+          "thumbnail": "https://i2.ytimg.com/vi/YZsJFVQ1G3M/hqdefault.jpg"
+        },
         {
           "title": "Build a Complete AI Information Extraction App in Microsoft Foundry",
           "link": "https://www.youtube.com/watch?v=dPi5pt4Ecys",
@@ -4033,20 +3954,9 @@
           "type": "video",
           "videoId": null,
           "thumbnail": "https://i3.ytimg.com/vi/v9r-pdSZ7zE/hqdefault.jpg"
-        },
-        {
-          "title": "Azure Content Understanding: Service vs. Models Explained #shorts",
-          "link": "https://www.youtube.com/shorts/udbGBfYXOWg",
-          "pubDate": "2026-12-11T20:02:42.000Z",
-          "summary": "Full video: https://youtu.be/Pq_wCIiV7Tk Content understanding is a Foundry service that calls your model deployments: a chat model to populate fields and an embedding model for training examples. It has its own usage meter, while model tokens are billed separately. #AI901 #AzureAI #Microsoft #Found",
-          "author": "Travis Roberts",
-          "categories": [],
-          "type": "video",
-          "videoId": null,
-          "thumbnail": "https://i2.ytimg.com/vi/udbGBfYXOWg/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.899Z",
+      "fetchedAt": "2026-12-18T20:20:29.787Z",
       "error": null
     },
     {
@@ -4111,7 +4021,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/i8pc61XHnJU/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.949Z",
+      "fetchedAt": "2026-12-18T20:20:29.927Z",
       "error": null
     },
     {
@@ -4176,7 +4086,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/4e7RrzsKbfc/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:27.951Z",
+      "fetchedAt": "2026-12-18T20:20:29.770Z",
       "error": null
     },
     {
@@ -4241,7 +4151,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/e1yehdbIJqI/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.030Z",
+      "fetchedAt": "2026-12-18T20:20:29.811Z",
       "error": null
     },
     {
@@ -4250,6 +4160,28 @@
       "type": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdLyCpZOXHLEU90qE3HzzNQ",
       "items": [
+        {
+          "title": "MMS Midway Full Recap",
+          "link": "https://www.youtube.com/watch?v=7zAe5AS5qcY",
+          "pubDate": "2026-12-18T19:25:17.000Z",
+          "summary": "Here is 3 minutes of what a blast MMS Midway was.",
+          "author": "Midwest Management Summit",
+          "categories": [],
+          "type": "video",
+          "videoId": "7zAe5AS5qcY",
+          "thumbnail": "https://i4.ytimg.com/vi/7zAe5AS5qcY/hqdefault.jpg"
+        },
+        {
+          "title": "MMS Midway Testimonial Video",
+          "link": "https://www.youtube.com/watch?v=0s2oDexZPEY",
+          "pubDate": "2026-12-18T19:14:54.000Z",
+          "summary": "Attendees tell us their thoughts on the event.",
+          "author": "Midwest Management Summit",
+          "categories": [],
+          "type": "video",
+          "videoId": "0s2oDexZPEY",
+          "thumbnail": "https://i1.ytimg.com/vi/0s2oDexZPEY/hqdefault.jpg"
+        },
         {
           "title": "MMS Midway: What's Something You Secretly Hate?",
           "link": "https://www.youtube.com/watch?v=Hkd3uUXlpmY",
@@ -4282,31 +4214,9 @@
           "type": "video",
           "videoId": "hAR2GKYdR_4",
           "thumbnail": "https://i1.ytimg.com/vi/hAR2GKYdR_4/hqdefault.jpg"
-        },
-        {
-          "title": "MMS Midway Tuesday Recap",
-          "link": "https://www.youtube.com/watch?v=hGOL20eWWRM",
-          "pubDate": "2026-10-29T04:02:07.000Z",
-          "summary": "",
-          "author": "Midwest Management Summit",
-          "categories": [],
-          "type": "video",
-          "videoId": "hGOL20eWWRM",
-          "thumbnail": "https://i1.ytimg.com/vi/hGOL20eWWRM/hqdefault.jpg"
-        },
-        {
-          "title": "MMS Midway Monday Recap",
-          "link": "https://www.youtube.com/watch?v=nTpjzkWYWBA",
-          "pubDate": "2026-10-28T22:50:07.000Z",
-          "summary": "",
-          "author": "Midwest Management Summit",
-          "categories": [],
-          "type": "video",
-          "videoId": "nTpjzkWYWBA",
-          "thumbnail": "https://i3.ytimg.com/vi/nTpjzkWYWBA/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.083Z",
+      "fetchedAt": "2026-12-18T20:20:30.535Z",
       "error": null
     },
     {
@@ -4371,7 +4281,7 @@
           "thumbnail": "https://i1.ytimg.com/vi/TDUWFZExM1k/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.084Z",
+      "fetchedAt": "2026-12-18T20:20:30.402Z",
       "error": null
     },
     {
@@ -4436,7 +4346,7 @@
           "thumbnail": "https://i2.ytimg.com/vi/1fd3lFUjWL0/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.147Z",
+      "fetchedAt": "2026-12-18T20:20:30.506Z",
       "error": null
     },
     {
@@ -4501,7 +4411,7 @@
           "thumbnail": "https://i4.ytimg.com/vi/wlboNynpXHY/hqdefault.jpg"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.083Z",
+      "fetchedAt": "2026-12-18T20:20:30.691Z",
       "error": null
     },
     {
@@ -4511,7 +4421,7 @@
       "badge": "Nerdio",
       "url": "https://getnerdio.com/resources/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:28.190Z",
+      "fetchedAt": "2026-12-18T20:20:30.766Z",
       "error": "HTTP 403"
     },
     {
@@ -4521,7 +4431,7 @@
       "badge": "Recast Software",
       "url": "https://www.recastsoftware.com/blog/feed/",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:28.280Z",
+      "fetchedAt": "2026-12-18T20:20:30.818Z",
       "error": null
     },
     {
@@ -4587,7 +4497,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:29.386Z",
+      "fetchedAt": "2026-12-18T20:20:32.192Z",
       "error": null
     },
     {
@@ -4643,7 +4553,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:28.211Z",
+      "fetchedAt": "2026-12-18T20:20:31.026Z",
       "error": null
     },
     {
@@ -4672,7 +4582,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:29.896Z",
+      "fetchedAt": "2026-12-18T20:20:32.745Z",
       "error": null
     },
     {
@@ -4728,7 +4638,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:29.419Z",
+      "fetchedAt": "2026-12-18T20:20:32.332Z",
       "error": null
     },
     {
@@ -4738,7 +4648,7 @@
       "badge": "Microsoft",
       "url": "https://learn.microsoft.com/api/search/rss?search=%22%2Fintune%2Fintune-service%2Ffundamentals%2Fin-development%22&locale=en-us&%24filter=%28category+eq+%27Documentation%27%29",
       "items": [],
-      "fetchedAt": "2026-12-18T14:43:29.767Z",
+      "fetchedAt": "2026-12-18T20:20:32.461Z",
       "error": null
     },
     {
@@ -4794,7 +4704,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:29.498Z",
+      "fetchedAt": "2026-12-18T20:20:32.335Z",
       "error": null
     },
     {
@@ -4823,7 +4733,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:29.951Z",
+      "fetchedAt": "2026-12-18T20:20:33.116Z",
       "error": null
     },
     {
@@ -4879,7 +4789,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:34.227Z",
+      "fetchedAt": "2026-12-18T20:20:37.467Z",
       "error": null
     },
     {
@@ -4935,7 +4845,7 @@
           "type": "official"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:30.616Z",
+      "fetchedAt": "2026-12-18T20:20:33.737Z",
       "error": null
     },
     {
@@ -4990,7 +4900,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:30.024Z",
+      "fetchedAt": "2026-12-18T20:20:32.845Z",
       "error": null
     },
     {
@@ -5045,7 +4955,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:34.373Z",
+      "fetchedAt": "2026-12-18T20:20:37.624Z",
       "error": null
     },
     {
@@ -5100,7 +5010,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:34.309Z",
+      "fetchedAt": "2026-12-18T20:20:37.547Z",
       "error": null
     },
     {
@@ -5165,7 +5075,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:39.300Z",
+      "fetchedAt": "2026-12-18T20:20:39.502Z",
       "error": null
     },
     {
@@ -5220,7 +5130,7 @@
           "type": "audio"
         }
       ],
-      "fetchedAt": "2026-12-18T14:43:34.409Z",
+      "fetchedAt": "2026-12-18T20:20:37.538Z",
       "error": null
     }
   ]
