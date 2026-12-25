@@ -18,6 +18,13 @@ const MAX_ITEMS = 5;
 const FEEDS = [
   // ── Blogs ──────────────────────────────────────────────────────────────────
   {
+    id: "ugurkoc",
+    label: "Ugur Koc",
+    type: "rss",
+    badge: "mvp",
+    url: "https://ugurkoc.de/feed",
+  },
+  {
     id: "tiagocarvalho",
     label: "Tiago S. Carvahlo",
     type: "rss",
