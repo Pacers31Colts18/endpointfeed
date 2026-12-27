@@ -19,7 +19,7 @@
 - Issue text is read from the event file, never placed into a shell command or `${{ }}` inside `run:`.
 - The `main` ruleset is not changed and gets no bypass.
 - Plan and spec stay out of `docs/`, which is the published site.
-- **Ask Joe before** every push, pull request, merge and repository setting change. Commits go on a feature branch.
+- **Ask the maintainer before** every push, pull request, merge and repository setting change. Commits go on a feature branch.
 
 ## Review Focus
 
@@ -80,7 +80,7 @@ Expected: run succeeds, and `generatedAt` is the time of that run.
 **Files:**
 - Create: `scripts/sources.json` (JSON array, same order, same fields)
 - Modify: `scripts/fetch-feeds.js`
-- Delete: `scripts/fetch-feeds.backup.js` only if Joe says so; otherwise leave it
+- Delete: `scripts/fetch-feeds.backup.js` only if the maintainer says so; otherwise leave it
 - Test: `scripts/test/sources.test.js`
 
 **Interfaces:**
