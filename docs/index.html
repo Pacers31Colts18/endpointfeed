@@ -248,7 +248,10 @@
       .top-in { padding: 6px 16px; }
       .layout { padding: 16px; gap: 16px; }
       #filters-btn { display: inline-flex; }
-      .sync, #mcp-link .lbl { display: none; }
+      .sync, #mcp-link .lbl, #submit-link .lbl { display: none; }
+      .top-in { gap: 10px 6px; }
+      .top-right { gap: 4px; margin-left: auto; }
+      #mcp-link, #submit-link { width: 40px; padding: 0; }
       .search { order: 9; flex-basis: 100%; max-width: none; }
       .kbd { display: none; }
       .sidebar { display: none; position: static; max-height: none; flex: 1 1 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 8px; }
@@ -287,6 +290,9 @@
     </div>
     <div class="top-right">
       <span class="sync" id="sync"><span class="dot"></span>loading…</span>
+      <a class="btn" id="submit-link" href="submit.html" aria-label="Submit a source" title="Submit a source">
+        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg><span class="lbl">Submit a source</span>
+      </a>
       <a class="btn" id="mcp-link" href="mcp.html">
         <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4"></path></svg><span class="lbl">MCP server</span>
       </a>
@@ -783,7 +789,8 @@ function renderSaved() {
 function renderSources() {
   const failing = FEEDS.filter(f => f.error).length;
   let html = `<div class="pagehead"><div class="grow"><h1>Sources</h1>
-    <p>${FEEDS.length} sources · ${FEEDS.length - failing} fetched OK${failing ? ' · <span style="color:var(--err)">' + failing + ' failing</span>' : ''}</p></div></div>`;
+    <p>${FEEDS.length} sources · ${FEEDS.length - failing} fetched OK${failing ? ' · <span style="color:var(--err)">' + failing + ' failing</span>' : ''}</p></div>
+    <a class="btn" href="submit.html">Submit a source</a></div>`;
   for (const t of TYPES) {
     const fs = FEEDS.filter(f => f.type === t.id).sort((a, b) => (b.error ? 1 : 0) - (a.error ? 1 : 0) || a.label.localeCompare(b.label));
     if (!fs.length) continue;

@@ -37,9 +37,12 @@ npx serve docs
 ├── docs/
 │   ├── index.html              # Dashboard UI
 │   ├── mcp.html                # MCP server docs page
+│   ├── submit.html             # Submit a source page
 │   └── feeds.json              # Built on each deploy, not committed
 ├── scripts/
 │   ├── fetch-feeds.js          # Feed fetcher script
+│   ├── sources.json            # The source list
+│   ├── check-source.js         # Checks submitted sources
 │   └── package.json
 └── mcp-server/                 # Remote MCP server (Cloudflare Worker)
     ├── src/index.ts
@@ -49,19 +52,20 @@ npx serve docs
 
 ## ➕ Adding More Feeds
 
-Edit `scripts/fetch-feeds.js` and add entries to the `FEEDS` array:
+Anyone with a GitHub account can suggest one at [endpointfeed.com/submit.html](https://endpointfeed.com/submit.html). The submission is checked and turned into a pull request for review. If two open submission pull requests conflict, edit the second issue after merging the first.
 
-```js
+To add one yourself, add an entry to `scripts/sources.json`:
+
+```json
 {
-  id: 'my-feed',
-  label: 'My Feed Name',
-  url: 'https://example.com/feed.xml',
-  category: 'my-category',   // used for filter buttons
-  color: '#ff6600'           // accent color in UI
+  "id": "my-feed",
+  "label": "My Feed Name",
+  "type": "rss",
+  "url": "https://example.com/feed.xml"
 }
 ```
 
-Then add a filter button in `docs/index.html` in the `.toolbar` section.
+`type` is `rss`, `video`, `audio` or `official`. Add `"badge": "MVP"` for a Microsoft MVP.
 
 ## 🔌 MCP Server
 
