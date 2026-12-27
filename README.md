@@ -9,20 +9,24 @@ Create a new public repo (e.g. `endpoint-feed`) and push this project to it.
 
 ### 2. Enable GitHub Pages
 1. Go to **Settings → Pages**
-2. Set **Source** to `Deploy from a branch`
-3. Set **Branch** to `main` and **Folder** to `/docs`
-4. Click **Save**
+2. Set **Source** to `GitHub Actions`
 
 Your dashboard will be live at `https://<your-username>.github.io/<repo-name>/`
 
-### 3. Run the First Feed Fetch
-The workflow runs every 4 hours automatically, but to populate data immediately:
+### 3. Run the First Deploy
+The workflow runs every 4 hours and on every push to `main`. To run it now:
 
 1. Go to **Actions** tab in your repo
 2. Click **Fetch RSS Feeds**
 3. Click **Run workflow → Run workflow**
 
-After it completes, refresh your GitHub Pages URL.
+It fetches the feeds and deploys `docs/`. `feeds.json` is built on each run and is not committed.
+
+### Preview locally
+```
+node scripts/fetch-feeds.js
+npx serve docs
+```
 
 ## 📁 Project Structure
 
@@ -33,7 +37,7 @@ After it completes, refresh your GitHub Pages URL.
 ├── docs/
 │   ├── index.html              # Dashboard UI
 │   ├── mcp.html                # MCP server docs page
-│   └── feeds.json              # Auto-generated feed data
+│   └── feeds.json              # Built on each deploy, not committed
 ├── scripts/
 │   ├── fetch-feeds.js          # Feed fetcher script
 │   └── package.json
