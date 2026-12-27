@@ -121,7 +121,7 @@ async function resolveYouTube(url, fetch) {
   if (channel) return YOUTUBE_FEED + channel[1];
 
   const page = await fetch(url.href);
-  for (const link of page.match(/<link\b[^>]*>/gi) || []) {
+  for (const link of page.match(/<link\b[^<>]*>/gi) || []) {
     if (!/application\/rss\+xml/i.test(link)) continue;
     const id = link.match(/feeds\/videos\.xml\?channel_id=(UC[\w-]+)/);
     if (id) return YOUTUBE_FEED + id[1];
@@ -130,10 +130,22 @@ async function resolveYouTube(url, fetch) {
 }
 
 function rootElement(xml) {
-  const body = xml.replace(/^\uFEFF/, "")
-    .replace(/<\?[\s\S]*?\?>|<!--[\s\S]*?-->|<!DOCTYPE[^>]*>/gi, "")
-    .trimStart();
-  return (body.match(/^<([\w:-]+)/) || [])[1] || "";
+  // Skip the prolog with indexOf: a lazy regex is quadratic on unclosed markers.
+  let at = xml.charCodeAt(0) === 0xfeff ? 1 : 0;
+  for (;;) {
+    at = xml.indexOf("<", at);
+    if (at === -1) return "";
+    const end = xml.startsWith("<?", at) ? "?>"
+      : xml.startsWith("<!--", at) ? "-->"
+      : xml.startsWith("<!", at) ? ">" : null;
+    if (!end) break;
+    const close = xml.indexOf(end, at + 2);
+    if (close === -1) return "";
+    at = close + end.length;
+  }
+  const name = /[\w:-]+/y;
+  name.lastIndex = at + 1;
+  return (name.exec(xml) || [""])[0];
 }
 
 // ── Checks ────────────────────────────────────────────────────────────────
@@ -176,7 +188,7 @@ async function checkSubmission(submission, sources, fetch) {
   }
   const items = parseXml(xml, type);
   if (!items.length) return fail("The feed has no items yet.");
-  if (type === "audio" && !/<enclosure\b[^>]*\btype\s*=\s*["']audio\//i.test(xml)) {
+  if (type === "audio" && !/<enclosure\b[^<>]*\btype\s*=\s*["']audio\//i.test(xml)) {
     return fail("The type is audio, but the feed has no audio episodes.");
   }
 
@@ -208,7 +220,8 @@ function formatPrBody(result, issueNumber) {
     ...titles.map((t) => `- ${quote(t)}`),
     "",
     'Before merging: check the site and MVP status. Add `"badge": "MVP"` if it applies.',
-    "Closing this pull request rejects the submission.",
+    "Closing this pull request rejects the submission. Close the issue too, or an edit reopens it.",
+    "Once you commit to this branch, issue edits no longer update it. Delete the branch to rebuild.",
     "",
   ].join("\n");
 }

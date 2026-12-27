@@ -52,7 +52,9 @@ npx serve docs
 
 ## ➕ Adding More Feeds
 
-Anyone with a GitHub account can suggest one at [endpointfeed.com/submit.html](https://endpointfeed.com/submit.html). The submission is checked and turned into a pull request for review. If two open submission pull requests conflict, edit the second issue after merging the first.
+Anyone with a GitHub account can suggest one at [endpointfeed.com/submit.html](https://endpointfeed.com/submit.html). The submission is checked and turned into a pull request for review. If two open submission pull requests conflict, edit the second issue after merging the first. Add a badge last: once you commit to a submission branch, issue edits no longer update it.
+
+GitHub turns off scheduled workflows after 60 days without repository activity. If the site shows "stale" after a quiet spell, re-enable **Fetch RSS Feeds** on the Actions tab.
 
 To add one yourself, add an entry to `scripts/sources.json`:
 

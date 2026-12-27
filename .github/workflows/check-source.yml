@@ -26,6 +26,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v6
@@ -35,28 +36,40 @@ jobs:
       # The script reads the issue from the event file. Never pass issue text to a shell.
       - name: Check the submission
         id: check
+        timeout-minutes: 3
         run: node scripts/check-source.js
 
+      # Also runs when the check crashed or timed out and set no result.
       - name: Explain the failure
-        if: steps.check.outputs.ok == 'false'
+        if: always() && steps.check.outputs.ok != 'true'
         run: |
+          branch="source/issue-$ISSUE"
+          [ -f comment.md ] || echo 'The check could not finish. Edit the issue to run it again.' > comment.md
           gh issue comment "$ISSUE" --body-file comment.md
           # An earlier passing version of this issue must not stay mergeable.
-          pr=$(gh pr list --head "source/issue-$ISSUE" --state open --json number --jq '.[0].number // empty')
-          if [ -n "$pr" ]; then gh pr close "$pr" --delete-branch; fi
+          # --head matches forks as well, so only take pull requests from this repo.
+          pr=$(gh pr list --head "$branch" --state open --json number,isCrossRepository --jq 'map(select(.isCrossRepository|not)) | .[0].number // empty')
+          if [ -n "$pr" ]; then gh pr close "$pr"; fi
 
       - name: Open or update the pull request
         if: steps.check.outputs.ok == 'true'
         run: |
           branch="source/issue-$ISSUE"
           title="Add source from #$ISSUE"
+          bot='github-actions[bot]@users.noreply.github.com'
+          # Never force-push over a reviewer's commit, such as an added badge.
+          if git fetch -q origin "$branch" 2>/dev/null &&
+             git log --format=%ae origin/main..FETCH_HEAD | grep -qvxF "$bot"; then
+            gh issue comment "$ISSUE" --body "The pull request has changes from a reviewer, so it was not updated."
+            exit 0
+          fi
           git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git config user.email "$bot"
           git switch -c "$branch"
           git add scripts/sources.json
           git commit -m "$title"
           git push --force origin "$branch"
-          pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+          pr=$(gh pr list --head "$branch" --state open --json number,isCrossRepository --jq 'map(select(.isCrossRepository|not)) | .[0].number // empty')
           if [ -n "$pr" ]; then
             gh pr edit "$pr" --body-file pr-body.md
           else
