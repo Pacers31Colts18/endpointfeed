@@ -1,0 +1,37 @@
+name: Submit a source
+description: Suggest a blog, podcast or video channel for EndpointFeed
+title: "Source: "
+labels: [source-submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Not sure what a feed URL is? See [how to find it](https://endpointfeed.com/submit.html).
+        Your submission is checked automatically, then reviewed by hand before it appears.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: How the source should be listed, up to 80 characters.
+      placeholder: example.com - Your Name
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      description: rss for blogs, audio for podcasts, video for video channels.
+      options:
+        - rss
+        - audio
+        - video
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed URL
+      description: The RSS or Atom feed. For YouTube, the channel link works too.
+      placeholder: https://example.com/feed
+    validations:
+      required: true
