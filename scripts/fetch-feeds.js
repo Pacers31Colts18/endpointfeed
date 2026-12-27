@@ -14,6 +14,8 @@ const { URL } = require("url");
 const PER_FEED_TIMEOUT = 8000;
 const BATCH_SIZE = 4;
 const MAX_ITEMS = 5;
+// A listed feed can change after review, so the site fetch is capped too.
+const FEED_LIMITS = { maxBytes: 50 * 1024 * 1024, timeout: 20000 };
 
 const FEEDS = require("./sources.json");
 
@@ -21,7 +23,11 @@ const FEEDS = require("./sources.json");
 // options: lookup, checkUrl(url), maxBytes (decompressed), timeout (total, ms)
 function fetchUrl(rawUrl, redirects = 5, options = {}) {
   const timeoutMs = options.timeout || PER_FEED_TIMEOUT;
-  return new Promise((resolve, reject) => {
+  return new Promise((done, fail) => {
+    let deadline;
+    // The deadline stays armed until the promise settles, whatever the socket does.
+    const resolve = (v) => { clearTimeout(deadline); done(v); };
+    const reject = (e) => { clearTimeout(deadline); fail(e); };
     if (redirects < 0) return reject(new Error("Too many redirects"));
 
     const parsed = new URL(rawUrl);
@@ -46,8 +52,13 @@ function fetchUrl(rawUrl, redirects = 5, options = {}) {
         [301, 302, 303, 307, 308].includes(res.statusCode) &&
         res.headers.location
       ) {
-        const next = new URL(res.headers.location, rawUrl).toString();
         res.resume();
+        let next;
+        try {
+          next = new URL(res.headers.location, rawUrl).toString();
+        } catch (err) {
+          return reject(err);
+        }
         return resolve(fetchUrl(next, redirects - 1, options));
       }
       if (res.statusCode !== 200) {
@@ -72,6 +83,9 @@ function fetchUrl(rawUrl, redirects = 5, options = {}) {
       });
       stream.on("end", () => resolve(Buffer.concat(chunks).toString("utf8")));
       stream.on("error", reject);
+      // pipe() does not forward errors, so a cut connection has to be caught here.
+      res.on("error", reject);
+      res.on("aborted", () => reject(new Error("Response cut short")));
     });
 
     const expire = () => {
@@ -80,41 +94,61 @@ function fetchUrl(rawUrl, redirects = 5, options = {}) {
     };
     req.on("timeout", expire);
     // The socket timeout only catches idle connections; this caps the total.
-    if (options.timeout) {
-      const deadline = setTimeout(expire, timeoutMs);
-      req.on("close", () => clearTimeout(deadline));
-    }
+    if (options.timeout) deadline = setTimeout(expire, timeoutMs);
     req.on("error", reject);
     req.end();
   });
 }
 
 // ── Minimal XML helpers ───────────────────────────────────────────────────
+// Feed text is untrusted: everything here has to stay linear on broken markup.
 function tag(xml, name) {
-  const re = new RegExp(`<${name}[^>]*>([\\s\\S]*?)<\\/${name}>`, "i");
-  const m = xml.match(re);
-  return m ? m[1].trim() : "";
+  const open = new RegExp(`<${name}[^<>]*>`, "i").exec(xml);
+  if (!open) return "";
+  const start = open.index + open[0].length;
+  const close = new RegExp(`<\\/${name}>`, "gi");
+  close.lastIndex = start;
+  const end = close.exec(xml);
+  return end ? xml.slice(start, end.index).trim() : "";
 }
 
 function tagAttr(xml, name, attr) {
-  const re = new RegExp(`<${name}[^>]*\\s${attr}="([^"]*)"`, "i");
+  const re = new RegExp(`<${name}[^<>]*\\s${attr}="([^"]*)"`, "i");
   const m = xml.match(re);
   return m ? m[1] : "";
 }
 
-function allTags(xml, name) {
-  const re = new RegExp(`<${name}[\\s>][\\s\\S]*?<\\/${name}>`, "gi");
-  return xml.match(re) || [];
+function allTags(xml, name, max = Infinity) {
+  const open = new RegExp(`<${name}(?=[\\s>])`, "gi");
+  const close = new RegExp(`<\\/${name}>`, "gi");
+  const found = [];
+  while (found.length < max) {
+    const start = open.exec(xml);
+    if (!start) break;
+    close.lastIndex = open.lastIndex;
+    if (!close.exec(xml)) break;
+    found.push(xml.slice(start.index, close.lastIndex));
+    open.lastIndex = close.lastIndex;
+  }
+  return found;
 }
 
 function stripTags(s) {
   return s
-    .replace(/<[^>]+>/g, "")
+    .replace(/<[^<>]+>/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
 function decodeCdata(s) {
-  return s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, (_, c) => c);
+  let out = "";
+  let at = 0;
+  for (;;) {
+    const start = s.indexOf("<![CDATA[", at);
+    const end = start === -1 ? -1 : s.indexOf("]]>", start + 9);
+    if (end === -1) return out + s.slice(at);
+    out += s.slice(at, start) + s.slice(start + 9, end);
+    at = end + 3;
+  }
 }
 function decodeEntities(s) {
   return s
@@ -131,15 +165,19 @@ function decodeEntities(s) {
 function clean(s) {
   return decodeEntities(decodeCdata(s)).trim();
 }
+// CDATA is unwrapped first, or stripTags removes the whole section as a tag.
+function text(s) {
+  return decodeEntities(stripTags(decodeCdata(s))).trim();
+}
 
 // ── Parse feed XML ────────────────────────────────────────────────────────
 function parseXml(xml, feedType) {
   const isAtom = /<feed[\s>]/i.test(xml);
   const itemTag = isAtom ? "entry" : "item";
-  const rawItems = allTags(xml, itemTag);
+  const rawItems = allTags(xml, itemTag, MAX_ITEMS);
 
-  return rawItems.slice(0, MAX_ITEMS).map((raw) => {
-    const title = clean(stripTags(tag(raw, "title") || "Untitled"));
+  return rawItems.map((raw) => {
+    const title = text(tag(raw, "title") || "Untitled");
 
     let link = "";
     if (isAtom) {
@@ -165,24 +203,22 @@ function parseXml(xml, feedType) {
       tag(raw, "content") ||
       tag(raw, "media:description") ||
       "";
-    const summary = clean(stripTags(rawSummary)).slice(0, 300);
+    const summary = text(rawSummary).slice(0, 300);
     const rawAuthor =
       tag(raw, "dc:creator") || tag(raw, "author") || tag(raw, "name") || "";
-    const author = clean(stripTags(tag(rawAuthor, "name") || rawAuthor));
+    const author = text(tag(rawAuthor, "name") || rawAuthor);
 
     let categories = [];
     if (isAtom) {
-      const catRe = /<category[^>]+term="([^"]*)"[^>]*\/?>/gi;
+      const catRe = /<category[^<>]+term="([^"]*)"[^<>]*>/gi;
       let m;
       while ((m = catRe.exec(raw)) !== null) {
         const c = clean(m[1]);
         if (c) categories.push(c);
       }
     } else {
-      const catRe = /<category[^>]*>([\s\S]*?)<\/category>/gi;
-      let m;
-      while ((m = catRe.exec(raw)) !== null) {
-        const c = stripTags(clean(m[1]));
+      for (const block of allTags(raw, "category")) {
+        const c = stripTags(clean(tag(block, "category")));
         if (c) categories.push(c);
       }
     }
@@ -215,7 +251,7 @@ function parseXml(xml, feedType) {
 async function fetchFeed(feed) {
   const start = Date.now();
   try {
-    const xml = await fetchUrl(feed.url);
+    const xml = await fetchUrl(feed.url, 5, FEED_LIMITS);
     const items = parseXml(xml, feed.type);
     console.log(
       `  ✓ ${feed.label} — ${items.length} items (${Date.now() - start}ms)`,
@@ -291,11 +327,14 @@ async function main() {
   );
 }
 
-module.exports = { fetchUrl, parseXml };
+module.exports = { fetchUrl, fetchFeed, parseXml };
 
 if (require.main === module) {
-  main().catch((e) => {
-    console.error("Fatal:", e);
-    process.exit(1);
-  });
+  main().then(
+    () => process.exit(0), // don't wait on abandoned sockets
+    (e) => {
+      console.error("Fatal:", e);
+      process.exit(1);
+    },
+  );
 }
