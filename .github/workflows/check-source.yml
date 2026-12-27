@@ -1,0 +1,64 @@
+name: Check Source Submission
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: source-${{ github.event.issue.number }}
+
+jobs:
+  check:
+    if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'source-submission')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+
+      # The script reads the issue from the event file. Never pass issue text to a shell.
+      - name: Check the submission
+        id: check
+        run: node scripts/check-source.js
+
+      - name: Explain the failure
+        if: steps.check.outputs.ok == 'false'
+        run: |
+          gh issue comment "$ISSUE" --body-file comment.md
+          # An earlier passing version of this issue must not stay mergeable.
+          pr=$(gh pr list --head "source/issue-$ISSUE" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then gh pr close "$pr" --delete-branch; fi
+
+      - name: Open or update the pull request
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          branch="source/issue-$ISSUE"
+          title="Add source from #$ISSUE"
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add scripts/sources.json
+          git commit -m "$title"
+          git push --force origin "$branch"
+          pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file pr-body.md
+          else
+            gh pr create --base main --head "$branch" --title "$title" --body-file pr-body.md
+          fi
